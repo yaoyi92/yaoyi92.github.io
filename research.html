@@ -64,6 +64,16 @@
     </div>
     <div class="topic-seg">
         <p class="finding">Machine learning models trained on first-principles data make simulations possible that would be too expensive to run directly. We trained artificial neural network models on SCAN and random phase approximation calculations to study nuclear quantum effects and their temperature dependence in liquid water, and built a deep neural network that de-orbitalizes the SCAN functional using its exact constraints and appropriate norms. We also work with SISSO, a symbolic regression method for explainable materials descriptors, and developed an active learning framework that couples physics-based simulations with machine learning for automated materials discovery.</p>
+        <div class="figure-row">
+            <figure>
+                <img src="./images/research_ai_nn_force_field.svg" alt="Diagram: a cluster of water molecules joined by dashed hydrogen bonds. The atoms inside a cutoff sphere around one oxygen are encoded as a descriptor G and passed through a neural network, which outputs the energy E. The forces F = −∂E/∂r are drawn as arrows on the atoms." width="720" height="480" loading="lazy">
+                <figcaption>A neural network force field: the surroundings of each atom in liquid water go into a neural network, which gives the energy E and the forces F on the atoms.</figcaption>
+            </figure>
+            <figure>
+                <img src="./images/research_ai_symbolic_regression.svg" alt="Diagram: an expression tree that combines the features x1, x2 and x3 with the operators plus, times, divide, square root and exp. It reads as the formula f = x1 times the square root of x2, plus exp(x3) divided by x1. A small plot shows data points y against f with a fitted straight line." width="720" height="480" loading="lazy">
+                <figcaption>Symbolic regression: simple operators join the input features into an expression tree, which reads as a short formula that is then fitted to data.</figcaption>
+            </figure>
+        </div>
         <ol class="pubs">
             <li class="pub">
                 <span class="pub-title">Roadmap on data-centric materials science</span>
@@ -94,6 +104,16 @@
     </div>
     <div class="topic-seg">
         <p class="finding">We develop and optimize scientific software for CPU and GPU supercomputers. This includes GPU performance tuning and CUDA kernels for the all-electron code FHI-aims, the ELSI interface to parallel eigensolvers and density-matrix solvers with multi-GPU support, MPI parallelization that takes all-electron hybrid density functional calculations beyond 10,000 atoms, and quantum chemistry on tensor processing units. We also ported the SISSO++ symbolic regression code to NVIDIA and AMD GPUs with the Kokkos performance-portability library.</p>
+        <div class="figure-row">
+            <figure>
+                <img src="./images/research_hpc_supercomputer.svg" alt="Diagram: five long rows of slim supercomputer cabinets, fading out to the left as if they continue, with a cable tray above each row joined to the network switch. One node near the end of the middle row is opened up on the right: two CPUs sharing memory, four GPUs, and a network adapter whose cable runs to the switch." width="720" height="480" loading="lazy">
+                <figcaption>A supercomputer: long rows of cabinets full of nodes, joined by a fast network so that they can share one calculation. Each node has its own CPUs, GPUs and memory.</figcaption>
+            </figure>
+            <figure>
+                <img src="./images/research_hpc_gpu.svg" alt="Diagram comparing two chips seen from above. Left, a CPU with four large cores and a shared cache works on four of ten data elements at a time. Right, a GPU with a grid of many small cores in blocks, a cache band across the middle and memory along both edges works on all ten data elements at once." width="720" height="480" loading="lazy">
+                <figcaption>A CPU has a few large cores; a GPU has very many small cores, fed by memory along its edges, so it can work on many data elements at once.</figcaption>
+            </figure>
+        </div>
         <ol class="pubs">
             <li class="pub">
                 <span class="pub-title">Roadmap on advancements of the FHI-aims software package</span>

@@ -348,6 +348,7 @@ main.wrap { padding-top: 2.5rem; padding-bottom: 4rem; min-height: 60vh; }
 .figure-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 0 0 1.25rem; align-items: center; }
 .figure-row figure { margin: 0; background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: .5rem; display: grid; place-items: center; }
 .figure-row img { display: block; max-height: 22rem; width: auto; }
+.figure-row figcaption { margin: .45rem .25rem .1rem; color: #3a454b; font-size: .88rem; line-height: 1.45; text-align: center; } /* figure boxes stay white in dark mode */
 .pubs { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; }
 .pub { display: grid; gap: .1rem; padding: .8rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
 .pub-title { font-weight: 650; line-height: 1.4; }
