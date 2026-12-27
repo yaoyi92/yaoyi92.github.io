@@ -49,15 +49,99 @@
 <div class="entry-content">
 <nav class="toc" aria-label="Research topics">
     <ul>
+        <li><a href="#artificial-intelligence-and-machine-learning">Artificial intelligence and machine learning</a></li>
+        <li><a href="#high-performance-computing">High performance computing</a></li>
         <li><a href="#influence-of-charge-transfer-to-water-dynamics-in-solutions">Influence of charge transfer to water dynamics in solutions</a></li>
         <li><a href="#applications-of-quantum-monte-carlo">Applications of Quantum Monte Carlo</a></li>
         <li><a href="#excited-state-electron-dynamics">Excited state electron dynamics</a></li>
-        <li><a href="#artificial-intelligence-and-machine-learning">Artificial intelligence and machine learning</a></li>
-        <li><a href="#high-performance-computing">High performance computing</a></li>
         <li><a href="#other-publications">Other publications</a></li>
     </ul>
 </nav>
 
+<section class="topic" id="artificial-intelligence-and-machine-learning" aria-labelledby="artificial-intelligence-and-machine-learning-h">
+    <div class="topic-head">
+<img class="topic-icon" src="./images/research_ai_ml.svg" alt="Neural network sketch" loading="lazy">        <h2 id="artificial-intelligence-and-machine-learning-h">Artificial intelligence and machine learning</h2>
+    </div>
+    <div class="topic-seg">
+        <p class="finding">Machine learning models trained on first-principles data make simulations possible that would be too expensive to run directly. We trained artificial neural network models on SCAN and random phase approximation calculations to study nuclear quantum effects and their temperature dependence in liquid water, and built a deep neural network that de-orbitalizes the SCAN functional using its exact constraints and appropriate norms. We also work with SISSO, a symbolic regression method for explainable materials descriptors, and developed an active learning framework that couples physics-based simulations with machine learning for automated materials discovery.</p>
+        <ol class="pubs">
+            <li class="pub">
+                <span class="pub-title">Roadmap on data-centric materials science</span>
+                <span class="pub-authors">Stefan Bauer, Peter Benner, Tristan Bereau, et al. (61 authors, including <strong class="me">Yi Yao</strong>)</span>
+                <a class="pub-venue" href="https://doi.org/10.1088/1361-651X/ad4d0d">Modelling and Simulation in Materials Science and Engineering 32, 063301 (2024)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Exact constraints and appropriate norms in machine-learned exchange-correlation functionals</span>
+                <span class="pub-authors">Kanun Pokharel, James W. Furness, <strong class="me">Yi Yao</strong>, Volker Blum, Tom J. P. Irons, Andrew M. Teale, Jianwei Sun</span>
+                <a class="pub-venue" href="https://doi.org/10.1063/5.0111183">The Journal of Chemical Physics 157, 174106 (2022)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Nuclear Quantum Effect and Its Temperature Dependence in Liquid Water from Random Phase Approximation via Artificial Neural Network</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong>, Yosuke Kanai</span>
+                <a class="pub-venue" href="https://doi.org/10.1021/acs.jpclett.1c01566">The Journal of Physical Chemistry Letters 12, 6354–6362 (2021)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Temperature dependence of nuclear quantum effects on liquid water via artificial neural network model based on SCAN meta-GGA functional</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong>, Yosuke Kanai</span>
+                <a class="pub-venue" href="https://doi.org/10.1063/5.0012815">The Journal of Chemical Physics 153, 044114 (2020)</a>
+            </li>
+        </ol>
+    </div>
+</section>
+<section class="topic" id="high-performance-computing" aria-labelledby="high-performance-computing-h">
+    <div class="topic-head">
+<img class="topic-icon" src="./images/research_hpc.svg" alt="Compute nodes sketch" loading="lazy">        <h2 id="high-performance-computing-h">High performance computing</h2>
+    </div>
+    <div class="topic-seg">
+        <p class="finding">We develop and optimize scientific software for CPU and GPU supercomputers. This includes GPU performance tuning and CUDA kernels for the all-electron code FHI-aims, the ELSI interface to parallel eigensolvers and density-matrix solvers with multi-GPU support, MPI parallelization that takes all-electron hybrid density functional calculations beyond 10,000 atoms, and quantum chemistry on tensor processing units. We also ported the SISSO++ symbolic regression code to NVIDIA and AMD GPUs with the Kokkos performance-portability library.</p>
+        <ol class="pubs">
+            <li class="pub">
+                <span class="pub-title">Roadmap on advancements of the FHI-aims software package</span>
+                <span class="pub-authors">Joseph W Abbott, Carlos Mera Acosta, Alaa Akkoush, et al. (206 authors, including <strong class="me">Yi Yao</strong>)</span>
+                <a class="pub-venue" href="https://doi.org/10.1088/2516-1075/ae8067">Electronic Structure 8, 042501 (2026)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">A high-performance and portable implementation of the SISSO method for CPUs and GPUs</span>
+                <span class="pub-authors">Sebastian Eibl, <strong class="me">Yi Yao</strong>, Matthias Scheffler, Markus Rampp, Luca M Ghiringhelli, Thomas A R Purcell</span>
+                <a class="pub-venue" href="https://doi.org/10.1088/2632-2153/ae0ab3">Machine Learning: Science and Technology 6, 047001 (2025)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Efficient all-electron hybrid density functionals for atomistic simulations beyond 10 000 atoms</span>
+                <span class="pub-authors">Sebastian Kokott, Florian Merz, <strong class="me">Yi Yao</strong>, Christian Carbogno, Mariana Rossi, Ville Havu, Markus Rampp, Matthias Scheffler, Volker Blum</span>
+                <a class="pub-venue" href="https://doi.org/10.1063/5.0208103">The Journal of Chemical Physics 161, 024112 (2024)</a>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Large Scale Quantum Chemistry with Tensor Processing Units</span>
+                <span class="pub-authors">Ryan Pederson, John Kozlowski, Ruyi Song, Jackson Beall, Martin Ganahl, Markus Hauru, Adam G. M. Lewis, <strong class="me">Yi Yao</strong>, Shrestha Basu Mallick, Volker Blum, Guifre Vidal</span>
+                <a class="pub-venue" href="https://doi.org/10.1021/acs.jctc.2c00876">Journal of Chemical Theory and Computation 19, 25–32 (2023)</a>
+            </li>
+        </ol>
+    </div>
+    <div class="topic-seg">
+        <ol class="pubs">
+            <li class="pub">
+                <span class="pub-title">Performance Boosting Portable Acceleration of SISSO++ for Symbolic Descriptor Learning with Kokkos</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
+                <span class="pub-venue">Kokkos User Group Meeting (2023)</span>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Performance Boosting Portable Acceleration of SISSO++ for Symbolic Descriptor Learning</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
+                <span class="pub-venue">Workshop on Data-Centric Cruising for New and Novel Materials, Mechanisms, and Insights (2023)</span>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Recent developments of ELSI infrastructure: Frozen Core Approximation and Single Precision Arithmetic</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
+                <span class="pub-venue">Invited talk, CECAM Workshop: Challenges and Advances in Solving Eigenproblems for Electronic-Structure Theory (2022)</span>
+            </li>
+            <li class="pub">
+                <span class="pub-title">Progress and Outlook in Eigenvalue and Density Matrix Solutions Across Platforms via the ELSI Interface</span>
+                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
+                <span class="pub-venue">Invited talk, Electronic Structure Library Workshop (2021)</span>
+            </li>
+        </ol>
+    </div>
+</section>
 <section class="topic" id="influence-of-charge-transfer-to-water-dynamics-in-solutions" aria-labelledby="influence-of-charge-transfer-to-water-dynamics-in-solutions-h">
     <div class="topic-head">
 <img class="topic-icon" src="./images/research_chargetransfer0.png" alt="Alt Text" loading="lazy">        <h2 id="influence-of-charge-transfer-to-water-dynamics-in-solutions-h">Influence of charge transfer to water dynamics in solutions</h2>
@@ -204,90 +288,6 @@
                 <span class="pub-title">Propagation of maximally localized Wannier functions in real-time TDDFT</span>
                 <span class="pub-authors">Dillon C. Yost, <strong class="me">Yi Yao</strong>, Yosuke Kanai</span>
                 <a class="pub-venue" href="https://doi.org/10.1063/1.5095631">The Journal of Chemical Physics 150, 194113 (2019)</a>
-            </li>
-        </ol>
-    </div>
-</section>
-<section class="topic" id="artificial-intelligence-and-machine-learning" aria-labelledby="artificial-intelligence-and-machine-learning-h">
-    <div class="topic-head">
-<img class="topic-icon" src="./images/research_ai_ml.svg" alt="Neural network sketch" loading="lazy">        <h2 id="artificial-intelligence-and-machine-learning-h">Artificial intelligence and machine learning</h2>
-    </div>
-    <div class="topic-seg">
-        <p class="finding">Machine learning models trained on first-principles data make simulations possible that would be too expensive to run directly. We trained artificial neural network models on SCAN and random phase approximation calculations to study nuclear quantum effects and their temperature dependence in liquid water, and built a deep neural network that de-orbitalizes the SCAN functional using its exact constraints and appropriate norms. We also work with SISSO, a symbolic regression method for explainable materials descriptors, and developed an active learning framework that couples physics-based simulations with machine learning for automated materials discovery.</p>
-        <ol class="pubs">
-            <li class="pub">
-                <span class="pub-title">Roadmap on data-centric materials science</span>
-                <span class="pub-authors">Stefan Bauer, Peter Benner, Tristan Bereau, et al. (61 authors, including <strong class="me">Yi Yao</strong>)</span>
-                <a class="pub-venue" href="https://doi.org/10.1088/1361-651X/ad4d0d">Modelling and Simulation in Materials Science and Engineering 32, 063301 (2024)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Exact constraints and appropriate norms in machine-learned exchange-correlation functionals</span>
-                <span class="pub-authors">Kanun Pokharel, James W. Furness, <strong class="me">Yi Yao</strong>, Volker Blum, Tom J. P. Irons, Andrew M. Teale, Jianwei Sun</span>
-                <a class="pub-venue" href="https://doi.org/10.1063/5.0111183">The Journal of Chemical Physics 157, 174106 (2022)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Nuclear Quantum Effect and Its Temperature Dependence in Liquid Water from Random Phase Approximation via Artificial Neural Network</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong>, Yosuke Kanai</span>
-                <a class="pub-venue" href="https://doi.org/10.1021/acs.jpclett.1c01566">The Journal of Physical Chemistry Letters 12, 6354–6362 (2021)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Temperature dependence of nuclear quantum effects on liquid water via artificial neural network model based on SCAN meta-GGA functional</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong>, Yosuke Kanai</span>
-                <a class="pub-venue" href="https://doi.org/10.1063/5.0012815">The Journal of Chemical Physics 153, 044114 (2020)</a>
-            </li>
-        </ol>
-    </div>
-</section>
-<section class="topic" id="high-performance-computing" aria-labelledby="high-performance-computing-h">
-    <div class="topic-head">
-<img class="topic-icon" src="./images/research_hpc.svg" alt="Compute nodes sketch" loading="lazy">        <h2 id="high-performance-computing-h">High performance computing</h2>
-    </div>
-    <div class="topic-seg">
-        <p class="finding">We develop and optimize scientific software for CPU and GPU supercomputers. This includes GPU performance tuning and CUDA kernels for the all-electron code FHI-aims, the ELSI interface to parallel eigensolvers and density-matrix solvers with multi-GPU support, MPI parallelization that takes all-electron hybrid density functional calculations beyond 10,000 atoms, and quantum chemistry on tensor processing units. We also ported the SISSO++ symbolic regression code to NVIDIA and AMD GPUs with the Kokkos performance-portability library.</p>
-        <ol class="pubs">
-            <li class="pub">
-                <span class="pub-title">Roadmap on advancements of the FHI-aims software package</span>
-                <span class="pub-authors">Joseph W Abbott, Carlos Mera Acosta, Alaa Akkoush, et al. (206 authors, including <strong class="me">Yi Yao</strong>)</span>
-                <a class="pub-venue" href="https://doi.org/10.1088/2516-1075/ae8067">Electronic Structure 8, 042501 (2026)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">A high-performance and portable implementation of the SISSO method for CPUs and GPUs</span>
-                <span class="pub-authors">Sebastian Eibl, <strong class="me">Yi Yao</strong>, Matthias Scheffler, Markus Rampp, Luca M Ghiringhelli, Thomas A R Purcell</span>
-                <a class="pub-venue" href="https://doi.org/10.1088/2632-2153/ae0ab3">Machine Learning: Science and Technology 6, 047001 (2025)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Efficient all-electron hybrid density functionals for atomistic simulations beyond 10 000 atoms</span>
-                <span class="pub-authors">Sebastian Kokott, Florian Merz, <strong class="me">Yi Yao</strong>, Christian Carbogno, Mariana Rossi, Ville Havu, Markus Rampp, Matthias Scheffler, Volker Blum</span>
-                <a class="pub-venue" href="https://doi.org/10.1063/5.0208103">The Journal of Chemical Physics 161, 024112 (2024)</a>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Large Scale Quantum Chemistry with Tensor Processing Units</span>
-                <span class="pub-authors">Ryan Pederson, John Kozlowski, Ruyi Song, Jackson Beall, Martin Ganahl, Markus Hauru, Adam G. M. Lewis, <strong class="me">Yi Yao</strong>, Shrestha Basu Mallick, Volker Blum, Guifre Vidal</span>
-                <a class="pub-venue" href="https://doi.org/10.1021/acs.jctc.2c00876">Journal of Chemical Theory and Computation 19, 25–32 (2023)</a>
-            </li>
-        </ol>
-    </div>
-    <div class="topic-seg">
-        <ol class="pubs">
-            <li class="pub">
-                <span class="pub-title">Performance Boosting Portable Acceleration of SISSO++ for Symbolic Descriptor Learning with Kokkos</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
-                <span class="pub-venue">Kokkos User Group Meeting (2023)</span>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Performance Boosting Portable Acceleration of SISSO++ for Symbolic Descriptor Learning</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
-                <span class="pub-venue">Workshop on Data-Centric Cruising for New and Novel Materials, Mechanisms, and Insights (2023)</span>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Recent developments of ELSI infrastructure: Frozen Core Approximation and Single Precision Arithmetic</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
-                <span class="pub-venue">Invited talk, CECAM Workshop: Challenges and Advances in Solving Eigenproblems for Electronic-Structure Theory (2022)</span>
-            </li>
-            <li class="pub">
-                <span class="pub-title">Progress and Outlook in Eigenvalue and Density Matrix Solutions Across Platforms via the ELSI Interface</span>
-                <span class="pub-authors"><strong class="me">Yi Yao</strong> (talk)</span>
-                <span class="pub-venue">Invited talk, Electronic Structure Library Workshop (2021)</span>
             </li>
         </ol>
     </div>
