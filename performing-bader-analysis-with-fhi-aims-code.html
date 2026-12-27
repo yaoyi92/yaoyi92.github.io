@@ -6,24 +6,19 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./performing-bader-analysis-with-fhi-aims-code.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="dft" />
-        <meta name="description" content="How to perform Bader analysis with FHI-aims code." />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="Performing Bader Analysis with FHI-aims code"/>
-        <meta property="og:url" content="./performing-bader-analysis-with-fhi-aims-code.html"/>
-        <meta property="og:description" content="How to perform Bader analysis with FHI-aims code."/>
-        <meta property="article:published_time" content="2021-06-15" />
-            <meta property="article:section" content="FHI-aims" />
-            <meta property="article:tag" content="dft" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./performing-bader-analysis-with-fhi-aims-code.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="dft" />
+    <meta name="description" content="How to perform Bader analysis with FHI-aims code." />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="Performing Bader Analysis with FHI-aims code"/>
+    <meta property="og:url" content="./performing-bader-analysis-with-fhi-aims-code.html"/>
+    <meta property="og:description" content="How to perform Bader analysis with FHI-aims code."/>
+    <meta property="article:published_time" content="2021-06-15" />
+    <meta property="article:section" content="FHI-aims" />
+    <meta property="article:tag" content="dft" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -64,7 +59,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <h4>Introduction</h4>
+<h4>Introduction</h4>
 <p>Bader analysis is a widely used technique to decompose the charge density into contributions from individual atoms <a href="https://pubs.acs.org/doi/10.1021/ar00109a003">[Bader]</a> <a href="https://iopscience.iop.org/article/10.1088/0953-8984/21/8/084204">[Tang]</a> <a href="https://doi.org/10.1063/1.3553716">[Yu]</a>. It belongs to the theory of atoms in molecules which helps explain the complex electronic interactions in molecules or materials. The electron density calculated by density functional theory is the most common object where Bader analysis working on. Especially, for the planewave pseudopotential codes such as VASP and Quantum Espresso, Bader analysis can be applied naturally on the electron density information saved in the <a href="http://paulbourke.net/dataformats/cube/">Cube files</a>, which are density values held on even distributed integration grids in periodic 3D space. </p>
 <h4>Difficulty with Cube file in all-electron full-potential code FHI-aims</h4>
 <p><a href="https://aimsclub.fhi-berlin.mpg.de/">FHI-aims</a> is an all-electron full-potential code based on the numerical atom-centered orbital basis functions <a href="https://www.sciencedirect.com/science/article/pii/S0010465509002033">[Blum]</a>. One advantage of FHI-aims implementation is the correct description of the cusp of the electron density in the core region near the nuclei. However, such cusps also raise a problem for the cube file output from the FHI-aims code. If we integrate the normal density information held in the cube file output by FHI-aims, the result can differ from the number of electrons in the system.</p>
@@ -589,7 +584,6 @@ My suspicion is the normalization of the integration grid with different setting
     (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
 }
 </script>
-
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>

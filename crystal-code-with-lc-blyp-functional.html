@@ -6,24 +6,19 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./crystal-code-with-lc-blyp-functional.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="dft" />
-        <meta name="description" content="using crystal to calculate scf with lc-blyp functional" />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="crystal code with lc-blyp functional"/>
-        <meta property="og:url" content="./crystal-code-with-lc-blyp-functional.html"/>
-        <meta property="og:description" content="using crystal to calculate scf with lc-blyp functional"/>
-        <meta property="article:published_time" content="2015-03-09" />
-            <meta property="article:section" content="misc" />
-            <meta property="article:tag" content="dft" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./crystal-code-with-lc-blyp-functional.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="dft" />
+    <meta name="description" content="using crystal to calculate scf with lc-blyp functional" />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="crystal code with lc-blyp functional"/>
+    <meta property="og:url" content="./crystal-code-with-lc-blyp-functional.html"/>
+    <meta property="og:description" content="using crystal to calculate scf with lc-blyp functional"/>
+    <meta property="article:published_time" content="2015-03-09" />
+    <meta property="article:section" content="misc" />
+    <meta property="article:tag" content="dft" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -64,7 +59,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <p><a href="http://www.crystal.unito.it/index.php">crystal</a> is a computational tool for solid state chemistry and physics. Basically, it does DFT. 
+<p><a href="http://www.crystal.unito.it/index.php">crystal</a> is a computational tool for solid state chemistry and physics. Basically, it does DFT. 
 I post here an example of lc-blyp calculation of bulk water system.</p>
 <p>When I did the lc-blyp calculation, the scf not converge is a problem. So I did a blyp calculation first. Then copy the fort.9 file to a new folder of fort.20 which is the density matrix file. And I will add a GUESSP command to the INPUT for lc-blyp calculation.</p>
 <p>Here is the inputs:</p>
@@ -500,6 +495,8 @@ mpirun <span class="nv">$CRYSTAL</span> &gt; H2O55.out1 <span class="p">&amp;</s
 <div class="highlight"><pre><span></span><code><span class="mf">12.4934</span> <span class="mf">12.4934</span> <span class="mf">12.4934</span>
 </code></pre></div>
 
+<!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) -->
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>

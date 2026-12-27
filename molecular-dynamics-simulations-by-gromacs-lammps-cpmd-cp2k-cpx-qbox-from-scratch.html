@@ -6,24 +6,19 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="molecular dynamics" />
-        <meta name="description" content="FPMD setup" />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="molecular dynamics simulations by gromacs lammps cpmd cp2k cp.x qbox from scratch"/>
-        <meta property="og:url" content="./molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html"/>
-        <meta property="og:description" content="FPMD setup"/>
-        <meta property="article:published_time" content="2017-01-09" />
-            <meta property="article:section" content="molecular dynamics" />
-            <meta property="article:tag" content="molecular dynamics" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="molecular dynamics" />
+    <meta name="description" content="FPMD setup" />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="molecular dynamics simulations by gromacs lammps cpmd cp2k cp.x qbox from scratch"/>
+    <meta property="og:url" content="./molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html"/>
+    <meta property="og:description" content="FPMD setup"/>
+    <meta property="article:published_time" content="2017-01-09" />
+    <meta property="article:section" content="molecular dynamics" />
+    <meta property="article:tag" content="molecular dynamics" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -64,7 +59,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <p>Example of setting up first principle molecular dynamics (FPMD) simulation from scratch. </p>
+<p>Example of setting up first principle molecular dynamics (FPMD) simulation from scratch. </p>
 <hr>
 <p>In FPMD simulations for liquids, usually, a classical MD simulation is needed to equilibrate the system. I gave examples of using gromacs and lammps as classical MD simulator and cpmd, cp2k, cp.x, qbox as FPMD simulator. The system of 55 water at room temperature is used as the example.    </p>
 <p>From scratch means I generate the initial structure from the water molecular structure.   </p>
@@ -628,7 +623,8 @@ run 100 10
 <p>After the simulation, I got trajs like this.  </p>
 <p><img alt="Alt Text" src="./images/water55_aimd.gif"></p>
 <hr>
-
+<!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) -->
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>

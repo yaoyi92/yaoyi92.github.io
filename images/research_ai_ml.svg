@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120" role="img" aria-labelledby="t">
+  <title id="t">Sketch of a small neural network</title>
+  <rect width="160" height="120" fill="#ffffff"/>
+  <g stroke="#9fb7b8" stroke-width="1.6" fill="none">
+    <path d="M30 30 L80 22 M30 30 L80 48 M30 30 L80 74 M30 30 L80 100
+             M30 60 L80 22 M30 60 L80 48 M30 60 L80 74 M30 60 L80 100
+             M30 90 L80 22 M30 90 L80 48 M30 90 L80 74 M30 90 L80 100
+             M80 22 L130 45 M80 48 L130 45 M80 74 L130 45 M80 100 L130 45
+             M80 22 L130 78 M80 48 L130 78 M80 74 L130 78 M80 100 L130 78"/>
+  </g>
+  <g fill="#0a6a70">
+    <circle cx="30" cy="30" r="8"/><circle cx="30" cy="60" r="8"/><circle cx="30" cy="90" r="8"/>
+  </g>
+  <g fill="#ffffff" stroke="#0a6a70" stroke-width="3">
+    <circle cx="80" cy="22" r="7"/><circle cx="80" cy="48" r="7"/><circle cx="80" cy="74" r="7"/><circle cx="80" cy="100" r="7"/>
+  </g>
+  <g fill="#b5541c">
+    <circle cx="130" cy="45" r="8"/><circle cx="130" cy="78" r="8"/>
+  </g>
+</svg>

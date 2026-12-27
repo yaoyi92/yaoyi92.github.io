@@ -524,174 +524,181 @@ My suspicion is the normalization of the integration grid with different setting
     (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
 }
 &lt;/script&gt;</content><category term="FHI-aims"></category><category term="dft"></category></entry><entry><title>SCAN TM pseudopotentials</title><link href="https://yaoyi92.github.io/scan-tm-pseudopotentials.html" rel="alternate"></link><published>2017-04-11T23:26:00+02:00</published><updated>2017-04-11T23:26:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2017-04-11:/scan-tm-pseudopotentials.html</id><summary type="html">&lt;p&gt;SCAN pseudopotentials&lt;/p&gt;</summary><content type="html">&lt;p&gt;Use at your own risk.&lt;/p&gt;
-&lt;table&gt;
-&lt;thead&gt;
-&lt;tr&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;th&gt;===&lt;/th&gt;
-&lt;/tr&gt;
-&lt;/thead&gt;
+&lt;div class="ptable-wrap"&gt;
+&lt;table class="ptable"&gt;
+&lt;caption class="visually-hidden"&gt;Periodic table of the SCAN pseudopotentials; linked elements download a UPF file&lt;/caption&gt;
+&lt;thead&gt;&lt;tr&gt;&lt;td&gt;&lt;/td&gt;&lt;th scope="col"&gt;1&lt;/th&gt;&lt;th scope="col"&gt;2&lt;/th&gt;&lt;th scope="col"&gt;3&lt;/th&gt;&lt;th scope="col"&gt;4&lt;/th&gt;&lt;th scope="col"&gt;5&lt;/th&gt;&lt;th scope="col"&gt;6&lt;/th&gt;&lt;th scope="col"&gt;7&lt;/th&gt;&lt;th scope="col"&gt;8&lt;/th&gt;&lt;th scope="col"&gt;9&lt;/th&gt;&lt;th scope="col"&gt;10&lt;/th&gt;&lt;th scope="col"&gt;11&lt;/th&gt;&lt;th scope="col"&gt;12&lt;/th&gt;&lt;th scope="col"&gt;13&lt;/th&gt;&lt;th scope="col"&gt;14&lt;/th&gt;&lt;th scope="col"&gt;15&lt;/th&gt;&lt;th scope="col"&gt;16&lt;/th&gt;&lt;th scope="col"&gt;17&lt;/th&gt;&lt;th scope="col"&gt;18&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
 &lt;tbody&gt;
 &lt;tr&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/H.SCAN.UPF"&gt;&lt;strong&gt;H&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/He.SCAN.UPF"&gt;&lt;strong&gt;He&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;th scope="row"&gt;1&lt;/th&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/H.SCAN.UPF" title="Download H.SCAN.UPF"&gt;&lt;strong&gt;H&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="el has noble"&gt;&lt;a href="./scan_pps/He.SCAN.UPF" title="Download He.SCAN.UPF"&gt;&lt;strong&gt;He&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Li.SCAN.UPF"&gt;&lt;strong&gt;Li&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Be.SCAN.UPF"&gt;&lt;strong&gt;Be&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/B.SCAN.UPF"&gt;&lt;strong&gt;B&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/C.SCAN.UPF"&gt;&lt;strong&gt;C&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/N.SCAN.UPF"&gt;&lt;strong&gt;N&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/O.SCAN.UPF"&gt;&lt;strong&gt;O&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/F.SCAN.UPF"&gt;&lt;strong&gt;F&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Ne.SCAN.UPF"&gt;&lt;strong&gt;Ne&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;th scope="row"&gt;2&lt;/th&gt;
+&lt;td class="el has alkali"&gt;&lt;a href="./scan_pps/Li.SCAN.UPF" title="Download Li.SCAN.UPF"&gt;&lt;strong&gt;Li&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has alkaline"&gt;&lt;a href="./scan_pps/Be.SCAN.UPF" title="Download Be.SCAN.UPF"&gt;&lt;strong&gt;Be&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="el has metalloid"&gt;&lt;a href="./scan_pps/B.SCAN.UPF" title="Download B.SCAN.UPF"&gt;&lt;strong&gt;B&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/C.SCAN.UPF" title="Download C.SCAN.UPF"&gt;&lt;strong&gt;C&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/N.SCAN.UPF" title="Download N.SCAN.UPF"&gt;&lt;strong&gt;N&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/O.SCAN.UPF" title="Download O.SCAN.UPF"&gt;&lt;strong&gt;O&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has halogen"&gt;&lt;a href="./scan_pps/F.SCAN.UPF" title="Download F.SCAN.UPF"&gt;&lt;strong&gt;F&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has noble"&gt;&lt;a href="./scan_pps/Ne.SCAN.UPF" title="Download Ne.SCAN.UPF"&gt;&lt;strong&gt;Ne&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;Na&lt;/td&gt;
-&lt;td&gt;Mg&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Al.SCAN.UPF"&gt;&lt;strong&gt;Al&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Si.SCAN.UPF"&gt;&lt;strong&gt;Si&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/P.SCAN.UPF"&gt;&lt;strong&gt;P&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/S.SCAN.UPF"&gt;&lt;strong&gt;S&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Cl.SCAN.UPF"&gt;&lt;strong&gt;Cl&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;Ar&lt;/td&gt;
+&lt;th scope="row"&gt;3&lt;/th&gt;
+&lt;td class="el alkali"&gt;&lt;span&gt;Na&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el alkaline"&gt;&lt;span&gt;Mg&lt;/span&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="el has post"&gt;&lt;a href="./scan_pps/Al.SCAN.UPF" title="Download Al.SCAN.UPF"&gt;&lt;strong&gt;Al&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has metalloid"&gt;&lt;a href="./scan_pps/Si.SCAN.UPF" title="Download Si.SCAN.UPF"&gt;&lt;strong&gt;Si&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/P.SCAN.UPF" title="Download P.SCAN.UPF"&gt;&lt;strong&gt;P&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has nonmetal"&gt;&lt;a href="./scan_pps/S.SCAN.UPF" title="Download S.SCAN.UPF"&gt;&lt;strong&gt;S&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el has halogen"&gt;&lt;a href="./scan_pps/Cl.SCAN.UPF" title="Download Cl.SCAN.UPF"&gt;&lt;strong&gt;Cl&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el noble"&gt;&lt;span&gt;Ar&lt;/span&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;K&lt;/td&gt;
-&lt;td&gt;Ca&lt;/td&gt;
-&lt;td&gt;Sc&lt;/td&gt;
-&lt;td&gt;Ti&lt;/td&gt;
-&lt;td&gt;V&lt;/td&gt;
-&lt;td&gt;Cr&lt;/td&gt;
-&lt;td&gt;Mn&lt;/td&gt;
-&lt;td&gt;Fe&lt;/td&gt;
-&lt;td&gt;Co&lt;/td&gt;
-&lt;td&gt;Ni&lt;/td&gt;
-&lt;td&gt;Cu&lt;/td&gt;
-&lt;td&gt;Zn&lt;/td&gt;
-&lt;td&gt;Ga&lt;/td&gt;
-&lt;td&gt;&lt;a href="https://yaoyi92.github.io/scan_pps/Ge.SCAN.UPF"&gt;&lt;strong&gt;Ge&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td&gt;As&lt;/td&gt;
-&lt;td&gt;Se&lt;/td&gt;
-&lt;td&gt;Br&lt;/td&gt;
-&lt;td&gt;Kr&lt;/td&gt;
+&lt;th scope="row"&gt;4&lt;/th&gt;
+&lt;td class="el alkali"&gt;&lt;span&gt;K&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el alkaline"&gt;&lt;span&gt;Ca&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Sc&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ti&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;V&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Cr&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Mn&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Fe&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Co&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ni&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Cu&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Zn&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;Ga&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el has metalloid"&gt;&lt;a href="./scan_pps/Ge.SCAN.UPF" title="Download Ge.SCAN.UPF"&gt;&lt;strong&gt;Ge&lt;/strong&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td class="el metalloid"&gt;&lt;span&gt;As&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el nonmetal"&gt;&lt;span&gt;Se&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el halogen"&gt;&lt;span&gt;Br&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el noble"&gt;&lt;span&gt;Kr&lt;/span&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;Rb&lt;/td&gt;
-&lt;td&gt;Sr&lt;/td&gt;
-&lt;td&gt;Y&lt;/td&gt;
-&lt;td&gt;Zr&lt;/td&gt;
-&lt;td&gt;Nb&lt;/td&gt;
-&lt;td&gt;Mo&lt;/td&gt;
-&lt;td&gt;Tc&lt;/td&gt;
-&lt;td&gt;Ru&lt;/td&gt;
-&lt;td&gt;Rh&lt;/td&gt;
-&lt;td&gt;Pd&lt;/td&gt;
-&lt;td&gt;Ag&lt;/td&gt;
-&lt;td&gt;Cd&lt;/td&gt;
-&lt;td&gt;In&lt;/td&gt;
-&lt;td&gt;Sn&lt;/td&gt;
-&lt;td&gt;Sb&lt;/td&gt;
-&lt;td&gt;Te&lt;/td&gt;
-&lt;td&gt;I&lt;/td&gt;
-&lt;td&gt;Xe&lt;/td&gt;
+&lt;th scope="row"&gt;5&lt;/th&gt;
+&lt;td class="el alkali"&gt;&lt;span&gt;Rb&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el alkaline"&gt;&lt;span&gt;Sr&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Y&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Zr&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Nb&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Mo&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Tc&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ru&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Rh&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Pd&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ag&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Cd&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;In&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;Sn&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el metalloid"&gt;&lt;span&gt;Sb&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el metalloid"&gt;&lt;span&gt;Te&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el halogen"&gt;&lt;span&gt;I&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el noble"&gt;&lt;span&gt;Xe&lt;/span&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;Cs&lt;/td&gt;
-&lt;td&gt;Ba&lt;/td&gt;
-&lt;td&gt;La&lt;/td&gt;
-&lt;td&gt;Hf&lt;/td&gt;
-&lt;td&gt;Ta&lt;/td&gt;
-&lt;td&gt;W&lt;/td&gt;
-&lt;td&gt;Re&lt;/td&gt;
-&lt;td&gt;Os&lt;/td&gt;
-&lt;td&gt;Ir&lt;/td&gt;
-&lt;td&gt;Pt&lt;/td&gt;
-&lt;td&gt;Au&lt;/td&gt;
-&lt;td&gt;Hg&lt;/td&gt;
-&lt;td&gt;Tl&lt;/td&gt;
-&lt;td&gt;Pb&lt;/td&gt;
-&lt;td&gt;Bi&lt;/td&gt;
-&lt;td&gt;Po&lt;/td&gt;
-&lt;td&gt;At&lt;/td&gt;
-&lt;td&gt;Rn&lt;/td&gt;
+&lt;th scope="row"&gt;6&lt;/th&gt;
+&lt;td class="el alkali"&gt;&lt;span&gt;Cs&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el alkaline"&gt;&lt;span&gt;Ba&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;La&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Hf&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ta&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;W&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Re&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Os&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ir&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Pt&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Au&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Hg&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;Tl&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;Pb&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el post"&gt;&lt;span&gt;Bi&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el metalloid"&gt;&lt;span&gt;Po&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el halogen"&gt;&lt;span&gt;At&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el noble"&gt;&lt;span&gt;Rn&lt;/span&gt;&lt;/td&gt;
 &lt;/tr&gt;
 &lt;tr&gt;
-&lt;td&gt;Fr&lt;/td&gt;
-&lt;td&gt;Ra&lt;/td&gt;
-&lt;td&gt;Ac&lt;/td&gt;
-&lt;td&gt;Rf&lt;/td&gt;
-&lt;td&gt;Db&lt;/td&gt;
-&lt;td&gt;Sg&lt;/td&gt;
-&lt;td&gt;Bh&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
-&lt;td&gt;&lt;/td&gt;
+&lt;th scope="row"&gt;7&lt;/th&gt;
+&lt;td class="el alkali"&gt;&lt;span&gt;Fr&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el alkaline"&gt;&lt;span&gt;Ra&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Ac&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Rf&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Db&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Sg&lt;/span&gt;&lt;/td&gt;
+&lt;td class="el tm"&gt;&lt;span&gt;Bh&lt;/span&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
+&lt;td class="empty"&gt;&lt;/td&gt;
 &lt;/tr&gt;
-&lt;/tbody&gt;
-&lt;/table&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p class="ptable-legend"&gt;&lt;span class="key has"&gt;Pseudopotential available (click to download the UPF file)&lt;/span&gt;&lt;span class="key"&gt;Not available&lt;/span&gt;&lt;/p&gt;
+&lt;ul aria-label="UPF files" class="ptable-files"&gt;&lt;li&gt;&lt;a href="./scan_pps/H.SCAN.UPF"&gt;&lt;strong&gt;H&lt;/strong&gt;&lt;span&gt;H.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/He.SCAN.UPF"&gt;&lt;strong&gt;He&lt;/strong&gt;&lt;span&gt;He.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Li.SCAN.UPF"&gt;&lt;strong&gt;Li&lt;/strong&gt;&lt;span&gt;Li.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Be.SCAN.UPF"&gt;&lt;strong&gt;Be&lt;/strong&gt;&lt;span&gt;Be.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/B.SCAN.UPF"&gt;&lt;strong&gt;B&lt;/strong&gt;&lt;span&gt;B.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/C.SCAN.UPF"&gt;&lt;strong&gt;C&lt;/strong&gt;&lt;span&gt;C.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/N.SCAN.UPF"&gt;&lt;strong&gt;N&lt;/strong&gt;&lt;span&gt;N.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/O.SCAN.UPF"&gt;&lt;strong&gt;O&lt;/strong&gt;&lt;span&gt;O.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/F.SCAN.UPF"&gt;&lt;strong&gt;F&lt;/strong&gt;&lt;span&gt;F.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Ne.SCAN.UPF"&gt;&lt;strong&gt;Ne&lt;/strong&gt;&lt;span&gt;Ne.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Al.SCAN.UPF"&gt;&lt;strong&gt;Al&lt;/strong&gt;&lt;span&gt;Al.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Si.SCAN.UPF"&gt;&lt;strong&gt;Si&lt;/strong&gt;&lt;span&gt;Si.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/P.SCAN.UPF"&gt;&lt;strong&gt;P&lt;/strong&gt;&lt;span&gt;P.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/S.SCAN.UPF"&gt;&lt;strong&gt;S&lt;/strong&gt;&lt;span&gt;S.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Cl.SCAN.UPF"&gt;&lt;strong&gt;Cl&lt;/strong&gt;&lt;span&gt;Cl.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="./scan_pps/Ge.SCAN.UPF"&gt;&lt;strong&gt;Ge&lt;/strong&gt;&lt;span&gt;Ge.SCAN.UPF&lt;/span&gt;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;
+
 &lt;h1&gt;reference:&lt;/h1&gt;
-&lt;p&gt;The Journal of Chemical Physics 146, 224105 (2017)&lt;/p&gt;</content><category term="DFT"></category><category term="DFT"></category></entry><entry><title>tricubic interpolation</title><link href="https://yaoyi92.github.io/tricubic-interpolation.html" rel="alternate"></link><published>2017-02-13T10:00:00+01:00</published><updated>2017-02-13T10:00:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2017-02-13:/tricubic-interpolation.html</id><summary type="html">&lt;p&gt;tricubic interpolation&lt;/p&gt;</summary><content type="html">&lt;p&gt;When dealing with charge density data or wave function data stored in a cube file, I sometimes would like to find a charge density in a specific point in the space. However, only density on grid is stored in the file. Interpolation is necessary for this purpose. In scipy, scipy.interpolate.RegularGridInterpolator can be used for 3d interpolation, but only "nearest" and "linear" method is available. In order to get high presicion, &lt;a href="http://onlinelibrary.wiley.com/doi/10.1002/nme.1296/full"&gt;Tricubic&lt;/a&gt; interpolation could help. In two packages, this function is available. &lt;a href="https://github.com/danielguterding/pytricubic"&gt;pytricubic&lt;/a&gt; and &lt;a href="https://eqtools.readthedocs.io/en/latest/eqtools.html#module-eqtools.trispline"&gt;eqtools&lt;/a&gt;, I tried both and both works fine. I would recommend the eqtools since it is easy to install and doesnt have a dependence on Eigen or boost.&lt;/p&gt;
+&lt;p&gt;The Journal of Chemical Physics 146, 224105 (2017)&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="DFT"></category><category term="DFT"></category></entry><entry><title>tricubic interpolation</title><link href="https://yaoyi92.github.io/tricubic-interpolation.html" rel="alternate"></link><published>2017-02-13T10:00:00+01:00</published><updated>2017-02-13T10:00:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2017-02-13:/tricubic-interpolation.html</id><summary type="html">&lt;p&gt;tricubic interpolation&lt;/p&gt;</summary><content type="html">&lt;p&gt;When dealing with charge density data or wave function data stored in a cube file, I sometimes would like to find a charge density in a specific point in the space. However, only density on grid is stored in the file. Interpolation is necessary for this purpose. In scipy, scipy.interpolate.RegularGridInterpolator can be used for 3d interpolation, but only "nearest" and "linear" method is available. In order to get high presicion, &lt;a href="http://onlinelibrary.wiley.com/doi/10.1002/nme.1296/full"&gt;Tricubic&lt;/a&gt; interpolation could help. In two packages, this function is available. &lt;a href="https://github.com/danielguterding/pytricubic"&gt;pytricubic&lt;/a&gt; and &lt;a href="https://eqtools.readthedocs.io/en/latest/eqtools.html#module-eqtools.trispline"&gt;eqtools&lt;/a&gt;, I tried both and both works fine. I would recommend the eqtools since it is easy to install and doesnt have a dependence on Eigen or boost.&lt;/p&gt;
 &lt;p&gt;Here I give a small test script for comparison of nearst, linear, and tricubic interpolation accuracy.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="kn"&gt;from&lt;/span&gt; &lt;span class="nn"&gt;scipy.interpolate&lt;/span&gt; &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;RegularGridInterpolator&lt;/span&gt;
 &lt;span class="kn"&gt;from&lt;/span&gt; &lt;span class="nn"&gt;eqtools.trispline&lt;/span&gt; &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="n"&gt;Spline&lt;/span&gt;
@@ -740,7 +747,10 @@ My suspicion is the normalization of the integration grid with different setting
 &lt;p&gt;It gave such result, showing better accuracy for tricubic interpolation.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="nv"&gt;average&lt;/span&gt; &lt;span class="nv"&gt;error&lt;/span&gt; &lt;span class="k"&gt;for&lt;/span&gt; &lt;span class="nv"&gt;nearest&lt;/span&gt;, &lt;span class="nv"&gt;linear&lt;/span&gt;, &lt;span class="nv"&gt;and&lt;/span&gt; &lt;span class="nv"&gt;tricubic&lt;/span&gt; &lt;span class="nv"&gt;interpolation&lt;/span&gt;
 &lt;span class="mi"&gt;0&lt;/span&gt;.&lt;span class="mi"&gt;0479790688641&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;.&lt;span class="mi"&gt;0103316526679&lt;/span&gt; &lt;span class="mi"&gt;0&lt;/span&gt;.&lt;span class="mi"&gt;000350221662438&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>molecular dynamics simulations by gromacs lammps cpmd cp2k cp.x qbox from scratch</title><link href="https://yaoyi92.github.io/molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html" rel="alternate"></link><published>2017-01-09T10:00:00+01:00</published><updated>2017-01-09T10:00:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2017-01-09:/molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html</id><summary type="html">&lt;p&gt;FPMD setup&lt;/p&gt;</summary><content type="html">&lt;p&gt;Example of setting up first principle molecular dynamics (FPMD) simulation from scratch. &lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>molecular dynamics simulations by gromacs lammps cpmd cp2k cp.x qbox from scratch</title><link href="https://yaoyi92.github.io/molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html" rel="alternate"></link><published>2017-01-09T10:00:00+01:00</published><updated>2017-01-09T10:00:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2017-01-09:/molecular-dynamics-simulations-by-gromacs-lammps-cpmd-cp2k-cpx-qbox-from-scratch.html</id><summary type="html">&lt;p&gt;FPMD setup&lt;/p&gt;</summary><content type="html">&lt;p&gt;Example of setting up first principle molecular dynamics (FPMD) simulation from scratch. &lt;/p&gt;
 &lt;hr&gt;
 &lt;p&gt;In FPMD simulations for liquids, usually, a classical MD simulation is needed to equilibrate the system. I gave examples of using gromacs and lammps as classical MD simulator and cpmd, cp2k, cp.x, qbox as FPMD simulator. The system of 55 water at room temperature is used as the example.    &lt;/p&gt;
 &lt;p&gt;From scratch means I generate the initial structure from the water molecular structure.   &lt;/p&gt;
@@ -1303,7 +1313,9 @@ run 100 10
 &lt;hr&gt;
 &lt;p&gt;After the simulation, I got trajs like this.  &lt;/p&gt;
 &lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/water55_aimd.gif"&gt;&lt;/p&gt;
-&lt;hr&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>bash loop template</title><link href="https://yaoyi92.github.io/bash-loop-template.html" rel="alternate"></link><published>2015-05-13T01:56:00+02:00</published><updated>2015-05-13T01:56:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-05-13:/bash-loop-template.html</id><summary type="html">&lt;p&gt;the simple use of bash&lt;/p&gt;</summary><content type="html">&lt;p&gt;A bash template for loops.&lt;/p&gt;
+&lt;hr&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>bash loop template</title><link href="https://yaoyi92.github.io/bash-loop-template.html" rel="alternate"></link><published>2015-05-13T01:56:00+02:00</published><updated>2015-05-13T01:56:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-05-13:/bash-loop-template.html</id><summary type="html">&lt;p&gt;the simple use of bash&lt;/p&gt;</summary><content type="html">&lt;p&gt;A bash template for loops.&lt;/p&gt;
 &lt;table class="highlighttable"&gt;&lt;tr&gt;&lt;td class="linenos"&gt;&lt;div class="linenodiv"&gt;&lt;pre&gt;&lt;span class="normal"&gt; 1&lt;/span&gt;
 &lt;span class="normal"&gt; 2&lt;/span&gt;
 &lt;span class="normal"&gt; 3&lt;/span&gt;
@@ -1336,9 +1348,13 @@ run 100 10
   &lt;span class="k"&gt;done&lt;/span&gt;
 &lt;span class="k"&gt;done&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
-&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;</content><category term="misc"></category><category term="bash"></category></entry><entry><title>cube file</title><link href="https://yaoyi92.github.io/cube-file.html" rel="alternate"></link><published>2015-05-07T01:56:00+02:00</published><updated>2015-05-07T01:56:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-05-07:/cube-file.html</id><summary type="html">&lt;p&gt;everything about cube file&lt;/p&gt;</summary><content type="html">&lt;p&gt;Cube file is a file format for electron density. &lt;/p&gt;
+&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="bash"></category></entry><entry><title>cube file</title><link href="https://yaoyi92.github.io/cube-file.html" rel="alternate"></link><published>2015-05-07T01:56:00+02:00</published><updated>2015-05-07T01:56:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-05-07:/cube-file.html</id><summary type="html">&lt;p&gt;everything about cube file&lt;/p&gt;</summary><content type="html">&lt;p&gt;Cube file is a file format for electron density. &lt;/p&gt;
 &lt;p&gt;I found a python code in dftb+ website which can manipulate cube files. &lt;a href="http://www.dftb-plus.info/fileadmin/DFTB-Plus/public/tools/waveplot/r0.3/cubemanip"&gt;link&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;It manipulate multiple cube files and can do all kinds of expressions using these cube files as input.&lt;/p&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>constrained Density Functional Theory with cp2k</title><link href="https://yaoyi92.github.io/constrained-density-functional-theory-with-cp2k.html" rel="alternate"></link><published>2015-03-09T14:56:00+01:00</published><updated>2015-03-09T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-03-09:/constrained-density-functional-theory-with-cp2k.html</id><summary type="html">&lt;p&gt;A simple example for constrained DFT with cp2k&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://pubs.acs.org/doi/pdf/10.1021/cr200148b"&gt;Constrained Density Functional Theory&lt;/a&gt; has many applications. Here I showed a simple example of cDFT of H2+ system. And I would like to constrain the electron on one proton with cp2k.&lt;/p&gt;
+&lt;p&gt;It manipulate multiple cube files and can do all kinds of expressions using these cube files as input.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>constrained Density Functional Theory with cp2k</title><link href="https://yaoyi92.github.io/constrained-density-functional-theory-with-cp2k.html" rel="alternate"></link><published>2015-03-09T14:56:00+01:00</published><updated>2015-03-09T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-03-09:/constrained-density-functional-theory-with-cp2k.html</id><summary type="html">&lt;p&gt;A simple example for constrained DFT with cp2k&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://pubs.acs.org/doi/pdf/10.1021/cr200148b"&gt;Constrained Density Functional Theory&lt;/a&gt; has many applications. Here I showed a simple example of cDFT of H2+ system. And I would like to constrain the electron on one proton with cp2k.&lt;/p&gt;
 &lt;p&gt;Here is the script.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="o"&gt;&amp;amp;&lt;/span&gt;&lt;span class="n"&gt;FORCE_EVAL&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
 &lt;span class="w"&gt;  &lt;/span&gt;&lt;span class="k"&gt;METHOD&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;Quickstep&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
@@ -1418,7 +1434,9 @@ run 100 10
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
 &lt;p&gt;And I also visulized the charge density cube file. Most of the charge density is on the left proton now.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/cdft_h2+_cp2k.jpeg"&gt;&lt;/p&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>crystal code with lc-blyp functional</title><link href="https://yaoyi92.github.io/crystal-code-with-lc-blyp-functional.html" rel="alternate"></link><published>2015-03-09T14:56:00+01:00</published><updated>2015-03-09T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-03-09:/crystal-code-with-lc-blyp-functional.html</id><summary type="html">&lt;p&gt;using crystal to calculate scf with lc-blyp functional&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://www.crystal.unito.it/index.php"&gt;crystal&lt;/a&gt; is a computational tool for solid state chemistry and physics. Basically, it does DFT. 
+&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/cdft_h2+_cp2k.jpeg"&gt;&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>crystal code with lc-blyp functional</title><link href="https://yaoyi92.github.io/crystal-code-with-lc-blyp-functional.html" rel="alternate"></link><published>2015-03-09T14:56:00+01:00</published><updated>2015-03-09T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-03-09:/crystal-code-with-lc-blyp-functional.html</id><summary type="html">&lt;p&gt;using crystal to calculate scf with lc-blyp functional&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://www.crystal.unito.it/index.php"&gt;crystal&lt;/a&gt; is a computational tool for solid state chemistry and physics. Basically, it does DFT. 
 I post here an example of lc-blyp calculation of bulk water system.&lt;/p&gt;
 &lt;p&gt;When I did the lc-blyp calculation, the scf not converge is a problem. So I did a blyp calculation first. Then copy the fort.9 file to a new folder of fort.20 which is the density matrix file. And I will add a GUESSP command to the INPUT for lc-blyp calculation.&lt;/p&gt;
 &lt;p&gt;Here is the inputs:&lt;/p&gt;
@@ -1852,7 +1870,10 @@ mpirun &lt;span class="nv"&gt;$CRYSTAL&lt;/span&gt; &amp;gt; H2O55.out1 &lt;span
 
 &lt;p&gt;box file is like this.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="mf"&gt;12.4934&lt;/span&gt; &lt;span class="mf"&gt;12.4934&lt;/span&gt; &lt;span class="mf"&gt;12.4934&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>generate initial structure by packmol</title><link href="https://yaoyi92.github.io/generate-initial-structure-by-packmol.html" rel="alternate"></link><published>2015-01-20T14:25:00+01:00</published><updated>2015-01-20T14:25:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-01-20:/generate-initial-structure-by-packmol.html</id><summary type="html">&lt;p&gt;generate initial structure by packmol&lt;/p&gt;</summary><content type="html">&lt;p&gt;The initial structure for md simulation will be generated by packmol then do an equilibrium step by lammps. The system I would like to prepare is 4M NaCl solution. ( 9 Na+ 9 Cl- and 115 H2O with the box size 15.5473 A. ) The template structure of Na+ and Cl- and tip4p H2O structure are prepared first. &lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="dft"></category></entry><entry><title>generate initial structure by packmol</title><link href="https://yaoyi92.github.io/generate-initial-structure-by-packmol.html" rel="alternate"></link><published>2015-01-20T14:25:00+01:00</published><updated>2015-01-20T14:25:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-01-20:/generate-initial-structure-by-packmol.html</id><summary type="html">&lt;p&gt;generate initial structure by packmol&lt;/p&gt;</summary><content type="html">&lt;p&gt;The initial structure for md simulation will be generated by packmol then do an equilibrium step by lammps. The system I would like to prepare is 4M NaCl solution. ( 9 Na+ 9 Cl- and 115 H2O with the box size 15.5473 A. ) The template structure of Na+ and Cl- and tip4p H2O structure are prepared first. &lt;/p&gt;
 &lt;p&gt;na.xyz&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="mf"&gt;2&lt;/span&gt;
 
@@ -1931,14 +1952,21 @@ $PACKMOL &amp;lt; $INPUT
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
 &lt;p&gt;Then I manually modified the molecule ids in data file.&lt;/p&gt;
-&lt;p&gt;After that, lammps is used to equilibrium the system.&lt;/p&gt;</content><category term="misc"></category><category term="misc"></category></entry><entry><title>using gaussian do ccsd calculation</title><link href="https://yaoyi92.github.io/using-gaussian-do-ccsd-calculation.html" rel="alternate"></link><published>2015-01-13T16:34:00+01:00</published><updated>2015-01-13T16:34:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-01-13:/using-gaussian-do-ccsd-calculation.html</id><summary type="html">&lt;p&gt;gaussian ccsd&lt;/p&gt;</summary><content type="html">&lt;p&gt;a bash script for gaussian ccsd calculation. Cube files are generated from cc density for bader analysis. pseudopotential and basis set are input manually the data are got from EMSL database.&lt;/p&gt;
-&lt;p&gt;The files(&lt;a href="https://yaoyi92.github.io/codes/cal.sh"&gt;cal.sh&lt;/a&gt;, &lt;a href="https://yaoyi92.github.io/codes/cubegen.in"&gt;cubegen.in&lt;/a&gt;, &lt;a href="https://yaoyi92.github.io/codes/nacl_com.sh"&gt;nacl_com.sh&lt;/a&gt;,&lt;a href="https://yaoyi92.github.io/codes/nacl_submit.sh"&gt;nacl_submit.sh&lt;/a&gt;)&lt;/p&gt;</content><category term="misc"></category><category term="misc"></category></entry><entry><title>simple awk and sed</title><link href="https://yaoyi92.github.io/simple-awk-and-sed.html" rel="alternate"></link><published>2014-12-24T01:56:00+01:00</published><updated>2014-12-24T01:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-24:/simple-awk-and-sed.html</id><summary type="html">&lt;p&gt;the simple use of awk and sed&lt;/p&gt;</summary><content type="html">&lt;p&gt;awk and sed are two powerful command line tools for text processing. The only usage I will use are these two. For all the other complicated tasks I would prefer to use python.&lt;/p&gt;
+&lt;p&gt;After that, lammps is used to equilibrium the system.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="misc"></category></entry><entry><title>using gaussian do ccsd calculation</title><link href="https://yaoyi92.github.io/using-gaussian-do-ccsd-calculation.html" rel="alternate"></link><published>2015-01-13T16:34:00+01:00</published><updated>2015-01-13T16:34:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2015-01-13:/using-gaussian-do-ccsd-calculation.html</id><summary type="html">&lt;p&gt;gaussian ccsd&lt;/p&gt;</summary><content type="html">&lt;p&gt;a bash script for gaussian ccsd calculation. Cube files are generated from cc density for bader analysis. pseudopotential and basis set are input manually the data are got from EMSL database.&lt;/p&gt;
+&lt;p&gt;The files(&lt;a href="https://yaoyi92.github.io/codes/cal.sh"&gt;cal.sh&lt;/a&gt;, &lt;a href="https://yaoyi92.github.io/codes/cubegen.in"&gt;cubegen.in&lt;/a&gt;, &lt;a href="https://yaoyi92.github.io/codes/nacl_com.sh"&gt;nacl_com.sh&lt;/a&gt;,&lt;a href="https://yaoyi92.github.io/codes/nacl_submit.sh"&gt;nacl_submit.sh&lt;/a&gt;)&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="misc"></category></entry><entry><title>simple awk and sed</title><link href="https://yaoyi92.github.io/simple-awk-and-sed.html" rel="alternate"></link><published>2014-12-24T01:56:00+01:00</published><updated>2014-12-24T01:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-24:/simple-awk-and-sed.html</id><summary type="html">&lt;p&gt;the simple use of awk and sed&lt;/p&gt;</summary><content type="html">&lt;p&gt;awk and sed are two powerful command line tools for text processing. The only usage I will use are these two. For all the other complicated tasks I would prefer to use python.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;awk &amp;#39;{print $1 &amp;quot; &amp;quot; $2 &amp;quot; &amp;quot; $3}&amp;#39; input &amp;gt; output
 
 sed &amp;#39;s/wrong/right/&amp;#39; input &amp;gt; output
 
 sed &amp;quot;/&amp;amp;word_after_which_to_insert/ r file_insert&amp;quot; template.inp &amp;gt; out.inp
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="misc"></category><category term="awk"></category><category term="sed"></category></entry><entry><title>ase</title><link href="https://yaoyi92.github.io/ase.html" rel="alternate"></link><published>2014-12-20T23:26:00+01:00</published><updated>2014-12-20T23:26:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-20:/ase.html</id><summary type="html">&lt;p&gt;ase&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://wiki.fysik.dtu.dk/ase/index.html"&gt;ase&lt;/a&gt; is a python library for atomic simulation. It can be used with a lot of code from first principle to classical md codes. It would be a good toy and test ground for atomic simulation. I plan to use it to test some algorithm with lj potential built in.&lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="awk"></category><category term="sed"></category></entry><entry><title>ase</title><link href="https://yaoyi92.github.io/ase.html" rel="alternate"></link><published>2014-12-20T23:26:00+01:00</published><updated>2014-12-20T23:26:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-20:/ase.html</id><summary type="html">&lt;p&gt;ase&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://wiki.fysik.dtu.dk/ase/index.html"&gt;ase&lt;/a&gt; is a python library for atomic simulation. It can be used with a lot of code from first principle to classical md codes. It would be a good toy and test ground for atomic simulation. I plan to use it to test some algorithm with lj potential built in.&lt;/p&gt;
 &lt;p&gt;Here is the process for me to install it on killdevil.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="n"&gt;load&lt;/span&gt; &lt;span class="n"&gt;anaconda&lt;/span&gt;
 &lt;span class="n"&gt;source&lt;/span&gt; &lt;span class="n"&gt;activate&lt;/span&gt; &lt;span class="n"&gt;my_root&lt;/span&gt;
@@ -1963,7 +1991,9 @@ sed &amp;quot;/&amp;amp;word_after_which_to_insert/ r file_insert&amp;quot; temp
 &lt;span class="c"&gt;OK&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;Now I can play around with it.&lt;/p&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>doing global optimization with minima hopping algorithm with cp2k</title><link href="https://yaoyi92.github.io/doing-global-optimization-with-minima-hopping-algorithm-with-cp2k.html" rel="alternate"></link><published>2014-12-20T23:26:00+01:00</published><updated>2014-12-20T23:26:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-20:/doing-global-optimization-with-minima-hopping-algorithm-with-cp2k.html</id><summary type="html">&lt;p&gt;using cp2k doing MINHOP global optimization method&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://scitation.aip.org/content/aip/journal/jcp/120/21/10.1063/1.1724816"&gt;Minima hopping&lt;/a&gt; is an effecient global minimization method. It is implemented in cp2k code. I have tested it on LJ38 clusters and found it performed very well. It is easy to using all the force methods in cp2k, and also easy to using multiple cores and easy to restart.&lt;/p&gt;
+&lt;p&gt;Now I can play around with it.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>doing global optimization with minima hopping algorithm with cp2k</title><link href="https://yaoyi92.github.io/doing-global-optimization-with-minima-hopping-algorithm-with-cp2k.html" rel="alternate"></link><published>2014-12-20T23:26:00+01:00</published><updated>2014-12-20T23:26:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-20:/doing-global-optimization-with-minima-hopping-algorithm-with-cp2k.html</id><summary type="html">&lt;p&gt;using cp2k doing MINHOP global optimization method&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://scitation.aip.org/content/aip/journal/jcp/120/21/10.1063/1.1724816"&gt;Minima hopping&lt;/a&gt; is an effecient global minimization method. It is implemented in cp2k code. I have tested it on LJ38 clusters and found it performed very well. It is easy to using all the force methods in cp2k, and also easy to using multiple cores and easy to restart.&lt;/p&gt;
 &lt;p&gt;I copied and modified the input file in cp2k test examples.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="o"&gt;&amp;amp;&lt;/span&gt;&lt;span class="k"&gt;GLOBAL&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
 &lt;span class="w"&gt;   &lt;/span&gt;&lt;span class="n"&gt;PROJECT_NAME&lt;/span&gt;&lt;span class="w"&gt; &lt;/span&gt;&lt;span class="n"&gt;LJ38_minhop_1&lt;/span&gt;&lt;span class="w"&gt;&lt;/span&gt;
@@ -2304,7 +2334,9 @@ grep &amp;quot;GLBOPT| Lowest reported potential energy&amp;quot; LJ38_minhop_1.
 &lt;p&gt;The two lowest energy structure are here with the energy of -0.173928415115, and -0.173252366954.
 Here are the structures of them.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/cp2k_lj38_minhop_min2.png"&gt;
-&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/cp2k_lj38_minhop_min1.png"&gt;&lt;/p&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>using horton do esp charge analysis</title><link href="https://yaoyi92.github.io/using-horton-do-esp-charge-analysis.html" rel="alternate"></link><published>2014-12-15T13:50:00+01:00</published><updated>2014-12-15T13:50:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-15:/using-horton-do-esp-charge-analysis.html</id><summary type="html">&lt;p&gt;horton esp&lt;/p&gt;</summary><content type="html">&lt;p&gt;In order to do esp charge analysis, I generate charge density cube file and electric potential cube file from cp2k (with GPW method, GAPW method has a problem generate charge density cube file). I post here the steps I use horton and these cube files to do esp charge analysis (follow this &lt;a href="http://theochem.github.io/horton/tut_espfit.html"&gt;link&lt;/a&gt; ).&lt;/p&gt;
+&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/cp2k_lj38_minhop_min1.png"&gt;&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>using horton do esp charge analysis</title><link href="https://yaoyi92.github.io/using-horton-do-esp-charge-analysis.html" rel="alternate"></link><published>2014-12-15T13:50:00+01:00</published><updated>2014-12-15T13:50:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-15:/using-horton-do-esp-charge-analysis.html</id><summary type="html">&lt;p&gt;horton esp&lt;/p&gt;</summary><content type="html">&lt;p&gt;In order to do esp charge analysis, I generate charge density cube file and electric potential cube file from cp2k (with GPW method, GAPW method has a problem generate charge density cube file). I post here the steps I use horton and these cube files to do esp charge analysis (follow this &lt;a href="http://theochem.github.io/horton/tut_espfit.html"&gt;link&lt;/a&gt; ).&lt;/p&gt;
 &lt;p&gt;Here is how I use it on killdevil.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="nb"&gt;load&lt;/span&gt; &lt;span class="n"&gt;anaconda&lt;/span&gt;
 &lt;span class="n"&gt;source&lt;/span&gt; &lt;span class="n"&gt;activate&lt;/span&gt; &lt;span class="n"&gt;my_root&lt;/span&gt;
@@ -2564,7 +2596,10 @@ Here are the structures of them.&lt;/p&gt;
 
 &lt;p&gt;Transfer it to csv file to read.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;horton-hdf2csv.py charges.h5 charges.csv
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>using horton do hirshfeld charge analysis</title><link href="https://yaoyi92.github.io/using-horton-do-hirshfeld-charge-analysis.html" rel="alternate"></link><published>2014-12-09T23:34:00+01:00</published><updated>2014-12-09T23:34:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-09:/using-horton-do-hirshfeld-charge-analysis.html</id><summary type="html">&lt;p&gt;horton hirshfeld&lt;/p&gt;</summary><content type="html">&lt;p&gt;In order to do hirshfeld charge analysis, I generate charge density cube file from cp2k (with GPW method, GAPW method has a problem generate charge density cube file). I post here the steps I use horton and this cube file to do hirshfeld charge analysis (follow this &lt;a href="http://theochem.github.io/horton/tut_part.html#id32"&gt;link&lt;/a&gt; ).&lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>using horton do hirshfeld charge analysis</title><link href="https://yaoyi92.github.io/using-horton-do-hirshfeld-charge-analysis.html" rel="alternate"></link><published>2014-12-09T23:34:00+01:00</published><updated>2014-12-09T23:34:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-09:/using-horton-do-hirshfeld-charge-analysis.html</id><summary type="html">&lt;p&gt;horton hirshfeld&lt;/p&gt;</summary><content type="html">&lt;p&gt;In order to do hirshfeld charge analysis, I generate charge density cube file from cp2k (with GPW method, GAPW method has a problem generate charge density cube file). I post here the steps I use horton and this cube file to do hirshfeld charge analysis (follow this &lt;a href="http://theochem.github.io/horton/tut_part.html#id32"&gt;link&lt;/a&gt; ).&lt;/p&gt;
 &lt;p&gt;Here is how I use it on killdevil.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="nb"&gt;load&lt;/span&gt; &lt;span class="n"&gt;anaconda&lt;/span&gt;
 &lt;span class="n"&gt;source&lt;/span&gt; &lt;span class="n"&gt;activate&lt;/span&gt; &lt;span class="n"&gt;my_root&lt;/span&gt;
@@ -2704,7 +2739,9 @@ module load cp2k/2.5.1
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;horton-hdf2csv.py output.h5 output.csv
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;The information I got based on hirshfeld analysis are in the file of output.csv.&lt;/p&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>horton</title><link href="https://yaoyi92.github.io/horton.html" rel="alternate"></link><published>2014-12-09T00:09:00+01:00</published><updated>2014-12-09T00:09:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-09:/horton.html</id><summary type="html">&lt;p&gt;horton&lt;/p&gt;</summary><content type="html">&lt;p&gt;horton is a development platform for electronic structure methods. It can do electronic density partition with different methods. I am trying to install it on killdevil, now.&lt;/p&gt;
+&lt;p&gt;The information I got based on hirshfeld analysis are in the file of output.csv.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>horton</title><link href="https://yaoyi92.github.io/horton.html" rel="alternate"></link><published>2014-12-09T00:09:00+01:00</published><updated>2014-12-09T00:09:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-09:/horton.html</id><summary type="html">&lt;p&gt;horton&lt;/p&gt;</summary><content type="html">&lt;p&gt;horton is a development platform for electronic structure methods. It can do electronic density partition with different methods. I am trying to install it on killdevil, now.&lt;/p&gt;
 &lt;p&gt;Here is how I use it on killdevil.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="nb"&gt;load&lt;/span&gt; &lt;span class="n"&gt;anaconda&lt;/span&gt;
 &lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="nb"&gt;load&lt;/span&gt; &lt;span class="n"&gt;gcc&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="mf"&gt;4.8&lt;/span&gt;&lt;span class="o"&gt;.&lt;/span&gt;&lt;span class="mi"&gt;1&lt;/span&gt;
@@ -2738,7 +2775,9 @@ nosetests -v horton
 &lt;span class="c"&gt;OK&lt;/span&gt;
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;This means I have succesfully install horton.&lt;/p&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>lis write matrix</title><link href="https://yaoyi92.github.io/lis-write-matrix.html" rel="alternate"></link><published>2014-12-04T14:56:00+01:00</published><updated>2014-12-04T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-04:/lis-write-matrix.html</id><summary type="html">&lt;p&gt;using lis to write a matrix instead of read from file&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://www.ssisc.org/lis/"&gt;lis&lt;/a&gt; is a parallel iterative solvers library for linear systems. Instead of read matrix from files, write matrix information directly in the code is useful. I tested it and gave an example here. The matrix is stored in csr form and distributed in all the cpus.&lt;/p&gt;
+&lt;p&gt;This means I have succesfully install horton.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>lis write matrix</title><link href="https://yaoyi92.github.io/lis-write-matrix.html" rel="alternate"></link><published>2014-12-04T14:56:00+01:00</published><updated>2014-12-04T14:56:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-04:/lis-write-matrix.html</id><summary type="html">&lt;p&gt;using lis to write a matrix instead of read from file&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://www.ssisc.org/lis/"&gt;lis&lt;/a&gt; is a parallel iterative solvers library for linear systems. Instead of read matrix from files, write matrix information directly in the code is useful. I tested it and gave an example here. The matrix is stored in csr form and distributed in all the cpus.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="cp"&gt;#include&lt;/span&gt; &lt;span class="cpf"&gt;&amp;lt;stdio.h&amp;gt;&lt;/span&gt;&lt;span class="cp"&gt;&lt;/span&gt;
 &lt;span class="cp"&gt;#include&lt;/span&gt; &lt;span class="cpf"&gt;&amp;quot;lis_config.h&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;&lt;/span&gt;
 &lt;span class="cp"&gt;#include&lt;/span&gt; &lt;span class="cpf"&gt;&amp;quot;lis.h&amp;quot;&lt;/span&gt;&lt;span class="cp"&gt;&lt;/span&gt;
@@ -2846,7 +2885,9 @@ nosetests -v horton
 mpiexec -n 2 ./test b x
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
-&lt;p&gt;However when the number of cpus is larger than the number of rows in A matrix the program will stuck. I am contacting lis developers to see if there is something wrong with the code.&lt;/p&gt;</content><category term="misc"></category><category term="parallel computing"></category></entry><entry><title>combine arrays on different cores</title><link href="https://yaoyi92.github.io/combine-arrays-on-different-cores.html" rel="alternate"></link><published>2014-12-04T13:40:00+01:00</published><updated>2014-12-04T13:40:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-04:/combine-arrays-on-different-cores.html</id><summary type="html">&lt;p&gt;using MPI_Allgatherv to combine arrays on different cores&lt;/p&gt;</summary><content type="html">&lt;p&gt;The way to combine arrays in different cores to a big array by MPI is using MPI_Allgatherv. An example I would like to test is like this.&lt;/p&gt;
+&lt;p&gt;However when the number of cpus is larger than the number of rows in A matrix the program will stuck. I am contacting lis developers to see if there is something wrong with the code.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="misc"></category><category term="parallel computing"></category></entry><entry><title>combine arrays on different cores</title><link href="https://yaoyi92.github.io/combine-arrays-on-different-cores.html" rel="alternate"></link><published>2014-12-04T13:40:00+01:00</published><updated>2014-12-04T13:40:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-04:/combine-arrays-on-different-cores.html</id><summary type="html">&lt;p&gt;using MPI_Allgatherv to combine arrays on different cores&lt;/p&gt;</summary><content type="html">&lt;p&gt;The way to combine arrays in different cores to a big array by MPI is using MPI_Allgatherv. An example I would like to test is like this.&lt;/p&gt;
 &lt;p&gt;Core 1 : 1&lt;/p&gt;
 &lt;p&gt;Core 2 : 2 2&lt;/p&gt;
 &lt;p&gt;Core 3 : 3 3 3&lt;/p&gt;
@@ -3006,14 +3047,20 @@ mpiexec -n 2 ./test b x
 &lt;span class="mf"&gt;33&lt;/span&gt; &lt;span class="mf"&gt;8&lt;/span&gt;
 &lt;span class="mf"&gt;34&lt;/span&gt; &lt;span class="mf"&gt;8&lt;/span&gt;
 &lt;span class="mf"&gt;35&lt;/span&gt; &lt;span class="mf"&gt;8&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="misc"></category><category term="parallel computing"></category></entry><entry><title>mdtraj</title><link href="https://yaoyi92.github.io/mdtraj.html" rel="alternate"></link><published>2014-12-02T16:08:00+01:00</published><updated>2014-12-02T16:08:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-02:/mdtraj.html</id><summary type="html">&lt;p&gt;mdtraj&lt;/p&gt;</summary><content type="html">&lt;p&gt;mdtraj is a python library to read, write and analyze MD trajectories. Here is its &lt;a href="http://http://mdtraj.org"&gt;website&lt;/a&gt;. It can be easy installed by conda and has the function to calculate distance for particles with periodic boundary conditions.&lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- &lt;a href="{filename}/article1.md"&gt;a link relative to content root&lt;/a&gt;
+&lt;a href="{filename}../article1.md"&gt;a link relative to current file&lt;/a&gt; --&gt;</content><category term="misc"></category><category term="parallel computing"></category></entry><entry><title>mdtraj</title><link href="https://yaoyi92.github.io/mdtraj.html" rel="alternate"></link><published>2014-12-02T16:08:00+01:00</published><updated>2014-12-02T16:08:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-12-02:/mdtraj.html</id><summary type="html">&lt;p&gt;mdtraj&lt;/p&gt;</summary><content type="html">&lt;p&gt;mdtraj is a python library to read, write and analyze MD trajectories. Here is its &lt;a href="http://http://mdtraj.org"&gt;website&lt;/a&gt;. It can be easy installed by conda and has the function to calculate distance for particles with periodic boundary conditions.&lt;/p&gt;
 &lt;p&gt;Here is how I use it on killdevil.&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="n"&gt;load&lt;/span&gt; &lt;span class="n"&gt;anaconda&lt;/span&gt;
 &lt;span class="n"&gt;module&lt;/span&gt; &lt;span class="n"&gt;load&lt;/span&gt; &lt;span class="n"&gt;gcc&lt;/span&gt;&lt;span class="o"&gt;/&lt;/span&gt;&lt;span class="mf"&gt;4.8.1&lt;/span&gt;
 &lt;span class="n"&gt;source&lt;/span&gt; &lt;span class="n"&gt;activate&lt;/span&gt; &lt;span class="n"&gt;my_root&lt;/span&gt;
 &lt;span class="n"&gt;ipython&lt;/span&gt;
 &lt;span class="kn"&gt;import&lt;/span&gt; &lt;span class="nn"&gt;mdtraj&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>dissipative particle dynamics of membrane from scratch</title><link href="https://yaoyi92.github.io/dissipative-particle-dynamics-of-membrane-from-scratch.html" rel="alternate"></link><published>2014-11-25T13:44:00+01:00</published><updated>2014-11-25T13:44:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-25:/dissipative-particle-dynamics-of-membrane-from-scratch.html</id><summary type="html">&lt;p&gt;Learning dissipative particle dynamics by lammps&lt;/p&gt;</summary><content type="html">&lt;p&gt;I perform a test dpd simulation of membrane started from the generation of structures. packmol is used for generate the input structure. lammps is used as the simulator. &lt;/p&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>dissipative particle dynamics of membrane from scratch</title><link href="https://yaoyi92.github.io/dissipative-particle-dynamics-of-membrane-from-scratch.html" rel="alternate"></link><published>2014-11-25T13:44:00+01:00</published><updated>2014-11-25T13:44:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-25:/dissipative-particle-dynamics-of-membrane-from-scratch.html</id><summary type="html">&lt;p&gt;Learning dissipative particle dynamics by lammps&lt;/p&gt;</summary><content type="html">&lt;p&gt;I perform a test dpd simulation of membrane started from the generation of structures. packmol is used for generate the input structure. lammps is used as the simulator. &lt;/p&gt;
 &lt;p&gt;The lipid structure is as follow(lipid.xyz):&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;&lt;span class="mf"&gt;11&lt;/span&gt;
 
@@ -3160,7 +3207,9 @@ mpiexec -n 2 ./test b x
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
 &lt;p&gt;The result movie is shown as below&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/dpd_movie.gif"&gt;&lt;/p&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>using ipython notebook remotely over an ssh tunnel</title><link href="https://yaoyi92.github.io/using-ipython-notebook-remotely-over-an-ssh-tunnel.html" rel="alternate"></link><published>2014-11-24T09:27:00+01:00</published><updated>2014-11-24T09:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-24:/using-ipython-notebook-remotely-over-an-ssh-tunnel.html</id><summary type="html">&lt;p&gt;ipython&lt;/p&gt;</summary><content type="html">&lt;p&gt;ipython notebook is a tool I loved. &lt;a href="http://wisdomthroughknowledge.blogspot.com/2012/07/accessing-ipython-notebook-remotely.html"&gt;Here&lt;/a&gt; is a tutorial of using ipython remotely with ssh tunnel. I list the commands here for remembering.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/dpd_movie.gif"&gt;&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>using ipython notebook remotely over an ssh tunnel</title><link href="https://yaoyi92.github.io/using-ipython-notebook-remotely-over-an-ssh-tunnel.html" rel="alternate"></link><published>2014-11-24T09:27:00+01:00</published><updated>2014-11-24T09:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-24:/using-ipython-notebook-remotely-over-an-ssh-tunnel.html</id><summary type="html">&lt;p&gt;ipython&lt;/p&gt;</summary><content type="html">&lt;p&gt;ipython notebook is a tool I loved. &lt;a href="http://wisdomthroughknowledge.blogspot.com/2012/07/accessing-ipython-notebook-remotely.html"&gt;Here&lt;/a&gt; is a tutorial of using ipython remotely with ssh tunnel. I list the commands here for remembering.&lt;/p&gt;
 &lt;p&gt;On killdevil&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;ipython notebook --no-browser --port=7000
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
@@ -3171,7 +3220,14 @@ mpiexec -n 2 ./test b x
 
 &lt;p&gt;On my webbrowser&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;http://localhost:8888
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>anaconda</title><link href="https://yaoyi92.github.io/anaconda.html" rel="alternate"></link><published>2014-11-23T13:40:00+01:00</published><updated>2014-11-23T13:40:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-23:/anaconda.html</id><summary type="html">&lt;p&gt;anaconda&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://store.continuum.io/cshop/anaconda/"&gt;anaconda&lt;/a&gt; is a python distribution for scientific computing. I used to use epd distribution but this one is better including tons of python packages built-in. The packages of numpy, scipy, ipython, numba, matplotlib are all included. The installation is also straight forward. I would like to recommend this distribution of python for scientists. It is totally free.&lt;/p&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>numba</title><link href="https://yaoyi92.github.io/numba.html" rel="alternate"></link><published>2014-11-23T11:52:00+01:00</published><updated>2014-11-23T11:52:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-23:/numba.html</id><summary type="html">&lt;p&gt;numba&lt;/p&gt;</summary><content type="html">&lt;p&gt;numba is a tool using jit to speed up python applications. Here is a &lt;a href="https://www.youtube.com/watch?v=COglHpt7KSs"&gt;video introduction&lt;/a&gt;.&lt;/p&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>dissipative particle dynamics</title><link href="https://yaoyi92.github.io/dissipative-particle-dynamics.html" rel="alternate"></link><published>2014-11-22T23:27:00+01:00</published><updated>2014-11-22T23:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-22:/dissipative-particle-dynamics.html</id><summary type="html">&lt;p&gt;Learning dissipative particle dynamics&lt;/p&gt;</summary><content type="html">&lt;p&gt;I learned about dissipative particle dynamics (DPD) with Max, Upendra, and Ardeshir. It is an amazing tool for simulation of mesoscale systems including polymers and bio-membranes.
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>anaconda</title><link href="https://yaoyi92.github.io/anaconda.html" rel="alternate"></link><published>2014-11-23T13:40:00+01:00</published><updated>2014-11-23T13:40:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-23:/anaconda.html</id><summary type="html">&lt;p&gt;anaconda&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="https://store.continuum.io/cshop/anaconda/"&gt;anaconda&lt;/a&gt; is a python distribution for scientific computing. I used to use epd distribution but this one is better including tons of python packages built-in. The packages of numpy, scipy, ipython, numba, matplotlib are all included. The installation is also straight forward. I would like to recommend this distribution of python for scientists. It is totally free.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>numba</title><link href="https://yaoyi92.github.io/numba.html" rel="alternate"></link><published>2014-11-23T11:52:00+01:00</published><updated>2014-11-23T11:52:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-23:/numba.html</id><summary type="html">&lt;p&gt;numba&lt;/p&gt;</summary><content type="html">&lt;p&gt;numba is a tool using jit to speed up python applications. Here is a &lt;a href="https://www.youtube.com/watch?v=COglHpt7KSs"&gt;video introduction&lt;/a&gt;.&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category></entry><entry><title>dissipative particle dynamics</title><link href="https://yaoyi92.github.io/dissipative-particle-dynamics.html" rel="alternate"></link><published>2014-11-22T23:27:00+01:00</published><updated>2014-11-22T23:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-22:/dissipative-particle-dynamics.html</id><summary type="html">&lt;p&gt;Learning dissipative particle dynamics&lt;/p&gt;</summary><content type="html">&lt;p&gt;I learned about dissipative particle dynamics (DPD) with Max, Upendra, and Ardeshir. It is an amazing tool for simulation of mesoscale systems including polymers and bio-membranes.
 The system size can be extened to µm ,and µs for time scale which is about 10^6 faster than regular molecular dynamics.&lt;/p&gt;
 &lt;p&gt;This post is for my learning process and materials of DPD.&lt;/p&gt;
 &lt;p&gt;Rob Groot seems to be the bigest name in the field of DPD. And he has really good slides for DPD. Here is the &lt;a href="http://www.cecam.org/upload/talk/presentation_2751.pdf"&gt;link&lt;/a&gt;. &lt;/p&gt;
@@ -3221,7 +3277,9 @@ The system size can be extened to µm ,and µs for time scale which is about 10^
 &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
 
 &lt;p&gt;The gr plot I got from this simulation is the same as the plot 2 in the paper.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/gr_dpd.png"&gt;&lt;/p&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>Install mpi4py on killdevil</title><link href="https://yaoyi92.github.io/install-mpi4py-on-killdevil.html" rel="alternate"></link><published>2014-11-22T23:27:00+01:00</published><updated>2014-11-22T23:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-22:/install-mpi4py-on-killdevil.html</id><summary type="html">&lt;p&gt;The way to install mpi4py on killdevil&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://mpi4py.scipy.org/"&gt;mpi4py&lt;/a&gt; is the package for python to take advantage of mpi. I am try to install it on killdevil.&lt;/p&gt;
+&lt;p&gt;&lt;img alt="Alt Text" src="https://yaoyi92.github.io/images/gr_dpd.png"&gt;&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category></entry><entry><title>Install mpi4py on killdevil</title><link href="https://yaoyi92.github.io/install-mpi4py-on-killdevil.html" rel="alternate"></link><published>2014-11-22T23:27:00+01:00</published><updated>2014-11-22T23:27:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-22:/install-mpi4py-on-killdevil.html</id><summary type="html">&lt;p&gt;The way to install mpi4py on killdevil&lt;/p&gt;</summary><content type="html">&lt;p&gt;&lt;a href="http://mpi4py.scipy.org/"&gt;mpi4py&lt;/a&gt; is the package for python to take advantage of mpi. I am try to install it on killdevil.&lt;/p&gt;
 &lt;p&gt;The modules: I got on killdevil are&lt;/p&gt;
 &lt;div class="highlight"&gt;&lt;pre&gt;&lt;span&gt;&lt;/span&gt;&lt;code&gt;Currently Loaded Modulefiles:
   1) null                   2) epd/7.2-2              3) openmpi_intel/12.1-5
@@ -3245,7 +3303,10 @@ Hello, World! I am process 4 of 5 on c-186-31.kd.unc.edu.
 Hello, World! I am process 0 of 5 on c-186-31.kd.unc.edu.
 Hello, World! I am process 3 of 5 on c-186-31.kd.unc.edu.
 Hello, World! I am process 2 of 5 on c-186-31.kd.unc.edu.
-&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</content><category term="python"></category><category term="python"></category><category term="parallel computing"></category></entry><entry><title>thermodynamics integration from scratch using cp2k</title><link href="https://yaoyi92.github.io/thermodynamics-integration-from-scratch-using-cp2k.html" rel="alternate"></link><published>2014-11-20T12:52:00+01:00</published><updated>2014-11-20T12:52:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-20:/thermodynamics-integration-from-scratch-using-cp2k.html</id><summary type="html">&lt;p&gt;help me remember some tools in setting up MD simulation and free energy calculation.&lt;/p&gt;</summary><content type="html">&lt;ol&gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
+
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="python"></category><category term="python"></category><category term="parallel computing"></category></entry><entry><title>thermodynamics integration from scratch using cp2k</title><link href="https://yaoyi92.github.io/thermodynamics-integration-from-scratch-using-cp2k.html" rel="alternate"></link><published>2014-11-20T12:52:00+01:00</published><updated>2014-11-20T12:52:00+01:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-11-20:/thermodynamics-integration-from-scratch-using-cp2k.html</id><summary type="html">&lt;p&gt;help me remember some tools in setting up MD simulation and free energy calculation.&lt;/p&gt;</summary><content type="html">&lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;2 ions in 512 water system is using to calculation the Potential of Mean Force (PMF) for ion pair. ( I was using 64 water system where the size of the box is only about 12.0Å, the PMF can only exceed to 6.0Å, if I use 512 water system the box size can be more than 24Å the PMF can exceed to 10.0Å. )&lt;/p&gt;
 &lt;/li&gt;
@@ -3280,7 +3341,9 @@ it used in this way.&lt;/p&gt;
 &lt;li&gt;
 &lt;p&gt;The &lt;a href="https://yaoyi92.github.io/codes/H2O_SPCE_HMN.inp"&gt;input file&lt;/a&gt; for cp2k. It is the input file for constraint dynamics. The lagrange multiplier will print out for the constraint force for the thermodynamics integration calculation. &lt;/p&gt;
 &lt;/li&gt;
-&lt;/ol&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category><category term="free energy calculation"></category></entry><entry><title>calculate madelung constant by ewald method</title><link href="https://yaoyi92.github.io/calculate-madelung-constant-by-ewald-method.html" rel="alternate"></link><published>2014-04-22T14:31:00+02:00</published><updated>2014-04-22T14:31:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-04-22:/calculate-madelung-constant-by-ewald-method.html</id><summary type="html">&lt;p&gt;Understand the details of ewald summation by calculate madelung constant&lt;/p&gt;</summary><content type="html">&lt;p&gt;I would like to understand the details of ewald summation. So, I took the
+&lt;/ol&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;</content><category term="molecular dynamics"></category><category term="molecular dynamics"></category><category term="free energy calculation"></category></entry><entry><title>calculate madelung constant by ewald method</title><link href="https://yaoyi92.github.io/calculate-madelung-constant-by-ewald-method.html" rel="alternate"></link><published>2014-04-22T14:31:00+02:00</published><updated>2014-04-22T14:31:00+02:00</updated><author><name>Yi Yao</name></author><id>tag:yaoyi92.github.io,2014-04-22:/calculate-madelung-constant-by-ewald-method.html</id><summary type="html">&lt;p&gt;Understand the details of ewald summation by calculate madelung constant&lt;/p&gt;</summary><content type="html">&lt;p&gt;I would like to understand the details of ewald summation. So, I took the
 calculation of madelung constant (&lt;a href="http://en.wikipedia.org/wiki/Madelung_constant"&gt;Wikipedia&lt;/a&gt;)
 as an example. I took two method to calculate madelung constant.
 One is calculate it by expanding cubes method, the other is ewald summation method.
@@ -3309,6 +3372,8 @@ We should take derivative over q to calculate the potential. Notice that some
 term exists which include 1/2. These are used to deal with double counting.
 When we want to calculate potential, these 1/2 should be erased.&lt;/p&gt;
 &lt;p&gt;&lt;span class="math"&gt;\(test^2\)&lt;/span&gt;&lt;/p&gt;
+&lt;!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) --&gt;
 &lt;p&gt;&lt;a href="https://yaoyi92.github.io/codes/madelung_realspace.m"&gt;madelung_realspace.m&lt;/a&gt;
 &lt;a href="https://yaoyi92.github.io/codes/madelung_ewald.m"&gt;madelung_ewald.m&lt;/a&gt;&lt;/p&gt;
 &lt;script type="text/javascript"&gt;if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {

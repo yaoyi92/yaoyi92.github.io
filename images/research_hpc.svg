@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120" role="img" aria-labelledby="t">
+  <title id="t">Sketch of connected compute nodes</title>
+  <rect width="160" height="120" fill="#ffffff"/>
+  <g stroke="#9fb7b8" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M38 34 H122 M38 60 H122 M38 86 H122 M38 34 V86 M80 34 V86 M122 34 V86"/>
+  </g>
+  <g fill="#ffffff" stroke="#0a6a70" stroke-width="3">
+    <rect x="24" y="22" width="28" height="24" rx="4"/>
+    <rect x="66" y="22" width="28" height="24" rx="4"/>
+    <rect x="108" y="22" width="28" height="24" rx="4"/>
+    <rect x="24" y="74" width="28" height="24" rx="4"/>
+    <rect x="66" y="74" width="28" height="24" rx="4"/>
+    <rect x="108" y="74" width="28" height="24" rx="4"/>
+  </g>
+  <g fill="#0a6a70">
+    <rect x="30" y="28" width="16" height="12" rx="1.5"/>
+    <rect x="72" y="28" width="16" height="12" rx="1.5"/>
+    <rect x="114" y="80" width="16" height="12" rx="1.5"/>
+    <rect x="30" y="80" width="16" height="12" rx="1.5"/>
+  </g>
+  <g fill="#b5541c">
+    <rect x="114" y="28" width="16" height="12" rx="1.5"/>
+    <rect x="72" y="80" width="16" height="12" rx="1.5"/>
+  </g>
+  <g stroke="#0a6a70" stroke-width="2" stroke-linecap="round">
+    <path d="M28 104 V112 M38 104 V112 M48 104 V112 M70 104 V112 M80 104 V112 M90 104 V112 M112 104 V112 M122 104 V112 M132 104 V112"/>
+  </g>
+</svg>

@@ -6,25 +6,20 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./thermodynamics-integration-from-scratch-using-cp2k.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="molecular dynamics,free energy calculation" />
-        <meta name="description" content="help me remember some tools in setting up MD simulation and free energy calculation." />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="thermodynamics integration from scratch using cp2k"/>
-        <meta property="og:url" content="./thermodynamics-integration-from-scratch-using-cp2k.html"/>
-        <meta property="og:description" content="help me remember some tools in setting up MD simulation and free energy calculation."/>
-        <meta property="article:published_time" content="2014-11-20" />
-            <meta property="article:section" content="molecular dynamics" />
-            <meta property="article:tag" content="molecular dynamics" />
-            <meta property="article:tag" content="free energy calculation" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./thermodynamics-integration-from-scratch-using-cp2k.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="molecular dynamics,free energy calculation" />
+    <meta name="description" content="help me remember some tools in setting up MD simulation and free energy calculation." />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="thermodynamics integration from scratch using cp2k"/>
+    <meta property="og:url" content="./thermodynamics-integration-from-scratch-using-cp2k.html"/>
+    <meta property="og:description" content="help me remember some tools in setting up MD simulation and free energy calculation."/>
+    <meta property="article:published_time" content="2014-11-20" />
+    <meta property="article:section" content="molecular dynamics" />
+    <meta property="article:tag" content="molecular dynamics" />
+    <meta property="article:tag" content="free energy calculation" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -66,7 +61,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <ol>
+<ol>
 <li>
 <p>2 ions in 512 water system is using to calculation the Potential of Mean Force (PMF) for ion pair. ( I was using 64 water system where the size of the box is only about 12.0Å, the PMF can only exceed to 6.0Å, if I use 512 water system the box size can be more than 24Å the PMF can exceed to 10.0Å. )</p>
 </li>
@@ -102,7 +97,8 @@ it used in this way.</p>
 <p>The <a href="./codes/H2O_SPCE_HMN.inp">input file</a> for cp2k. It is the input file for constraint dynamics. The lagrange multiplier will print out for the constraint force for the thermodynamics integration calculation. </p>
 </li>
 </ol>
-
+<!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) -->
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>

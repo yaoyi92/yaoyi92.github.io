@@ -6,26 +6,21 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./calculate-madelung-constant-by-ewald-method.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="molecular dynamics,ewald,matlab" />
-        <meta name="description" content="Understand the details of ewald summation by calculate madelung constant" />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="calculate madelung constant by ewald method"/>
-        <meta property="og:url" content="./calculate-madelung-constant-by-ewald-method.html"/>
-        <meta property="og:description" content="Understand the details of ewald summation by calculate madelung constant"/>
-        <meta property="article:published_time" content="2014-04-22" />
-            <meta property="article:section" content="molecular dynamics" />
-            <meta property="article:tag" content="molecular dynamics" />
-            <meta property="article:tag" content="ewald" />
-            <meta property="article:tag" content="matlab" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./calculate-madelung-constant-by-ewald-method.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="molecular dynamics,ewald,matlab" />
+    <meta name="description" content="Understand the details of ewald summation by calculate madelung constant" />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="calculate madelung constant by ewald method"/>
+    <meta property="og:url" content="./calculate-madelung-constant-by-ewald-method.html"/>
+    <meta property="og:description" content="Understand the details of ewald summation by calculate madelung constant"/>
+    <meta property="article:published_time" content="2014-04-22" />
+    <meta property="article:section" content="molecular dynamics" />
+    <meta property="article:tag" content="molecular dynamics" />
+    <meta property="article:tag" content="ewald" />
+    <meta property="article:tag" content="matlab" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -68,7 +63,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <p>I would like to understand the details of ewald summation. So, I took the
+<p>I would like to understand the details of ewald summation. So, I took the
 calculation of madelung constant (<a href="http://en.wikipedia.org/wiki/Madelung_constant">Wikipedia</a>)
 as an example. I took two method to calculate madelung constant.
 One is calculate it by expanding cubes method, the other is ewald summation method.
@@ -97,6 +92,8 @@ We should take derivative over q to calculate the potential. Notice that some
 term exists which include 1/2. These are used to deal with double counting.
 When we want to calculate potential, these 1/2 should be erased.</p>
 <p><span class="math">\(test^2\)</span></p>
+<!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) -->
 <p><a href="./codes/madelung_realspace.m">madelung_realspace.m</a>
 <a href="./codes/madelung_ewald.m">madelung_ewald.m</a></p>
 <script type="text/javascript">if (!document.getElementById('mathjaxscript_pelican_#%@#$@#')) {
@@ -161,7 +158,6 @@ When we want to calculate potential, these 1/2 should be erased.</p>
     (document.body || document.getElementsByTagName('head')[0]).appendChild(mathjaxscript);
 }
 </script>
-
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>

@@ -6,24 +6,19 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-
-
-<link rel="canonical" href="./lis-write-matrix.html">
-
-        <meta name="author" content="Yi Yao" />
-        <meta name="keywords" content="parallel computing" />
-        <meta name="description" content="using lis to write a matrix instead of read from file" />
-
-        <meta property="og:site_name" content="Yi Yao's Homepage" />
-        <meta property="og:type" content="article"/>
-        <meta property="og:title" content="lis write matrix"/>
-        <meta property="og:url" content="./lis-write-matrix.html"/>
-        <meta property="og:description" content="using lis to write a matrix instead of read from file"/>
-        <meta property="article:published_time" content="2014-12-04" />
-            <meta property="article:section" content="misc" />
-            <meta property="article:tag" content="parallel computing" />
-            <meta property="article:author" content="Yi Yao" />
+    <link rel="canonical" href="./lis-write-matrix.html">
+    <meta name="author" content="Yi Yao" />
+    <meta name="keywords" content="parallel computing" />
+    <meta name="description" content="using lis to write a matrix instead of read from file" />
+    <meta property="og:site_name" content="Yi Yao's Homepage" />
+    <meta property="og:type" content="article"/>
+    <meta property="og:title" content="lis write matrix"/>
+    <meta property="og:url" content="./lis-write-matrix.html"/>
+    <meta property="og:description" content="using lis to write a matrix instead of read from file"/>
+    <meta property="article:published_time" content="2014-12-04" />
+    <meta property="article:section" content="misc" />
+    <meta property="article:tag" content="parallel computing" />
+    <meta property="article:author" content="Yi Yao" />
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
@@ -64,7 +59,7 @@
         </p>
     </header>
     <div class="entry-content prose">
-                <p><a href="http://www.ssisc.org/lis/">lis</a> is a parallel iterative solvers library for linear systems. Instead of read matrix from files, write matrix information directly in the code is useful. I tested it and gave an example here. The matrix is stored in csr form and distributed in all the cpus.</p>
+<p><a href="http://www.ssisc.org/lis/">lis</a> is a parallel iterative solvers library for linear systems. Instead of read matrix from files, write matrix information directly in the code is useful. I tested it and gave an example here. The matrix is stored in csr form and distributed in all the cpus.</p>
 <div class="highlight"><pre><span></span><code><span class="cp">#include</span> <span class="cpf">&lt;stdio.h&gt;</span><span class="cp"></span>
 <span class="cp">#include</span> <span class="cpf">&quot;lis_config.h&quot;</span><span class="cp"></span>
 <span class="cp">#include</span> <span class="cpf">&quot;lis.h&quot;</span><span class="cp"></span>
@@ -173,7 +168,8 @@ mpiexec -n 2 ./test b x
 </code></pre></div>
 
 <p>However when the number of cpus is larger than the number of rows in A matrix the program will stuck. I am contacting lis developers to see if there is something wrong with the code.</p>
-
+<!-- [a link relative to content root]({filename}/article1.md)
+[a link relative to current file]({filename}../article1.md) -->
     </div>
     <footer class="post-foot">
         <a href="./categories.html">&larr; All posts</a>
