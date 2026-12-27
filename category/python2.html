@@ -19,98 +19,67 @@
         <meta property="og:title" content="Yi Yao's Homepage"/>
         <meta property="og:url" content=".."/>
         <meta property="og:description" content="Yi Yao's Homepage"/>
-
-
-
-    <!-- Bootstrap -->
-        <link rel="stylesheet" href="../themestatic/css/bootstrap.min.css" type="text/css"/>
-    <link href="../themestatic/css/font-awesome.min.css" rel="stylesheet">
-
-    <link href="../themestatic/css/pygments/native.css" rel="stylesheet">
-    <link rel="stylesheet" href="../themestatic/css/style.css" type="text/css"/>
-
-
-
+    <meta name="color-scheme" content="light dark">
+    <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+    <link rel="stylesheet" href="../themestatic/css/site.css">
+    <link rel="alternate" type="application/atom+xml" title="Yi Yao's Homepage Atom feed" href="../feeds/yi-yao.atom.xml">
+    <link rel="alternate" type="application/rss+xml" title="Yi Yao's Homepage RSS feed" href="../feeds/yi-yao.rss.xml">
 </head>
-<body>
-
-<div class="navbar navbar-default navbar-fixed-top" role="navigation">
-    <div class="container">
-        <div class="navbar-header">
-            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
+<body class="page-list">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="../index.html">
+            <span class="brand-tile" aria-hidden="true"><span class="brand-num">92</span><span class="brand-sym">Yy</span></span>
+            <span class="brand-name">Yi Yao's Homepage</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="../index.html">About Me</a></li>
+                <li><a href="../research.html">Research</a></li>
+                <li><a href="../categories.html" aria-current="page">Research Blogs</a></li>
+            </ul>
+            <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
             </button>
-            <a href="../" class="navbar-brand">
-Yi Yao's Homepage            </a>
-        </div>
-        <div class="collapse navbar-collapse navbar-ex1-collapse">
-            <ul class="nav navbar-nav">
-                    <li><a href="index.html">About Me</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="categories.html">Research Blogs</a></li>
-            </ul>
-            <ul class="nav navbar-nav navbar-right">
-            </ul>
-        </div>
-        <!-- /.navbar-collapse -->
+        </nav>
     </div>
-</div> <!-- /.navbar -->
+</header>
 
-<!-- Banner -->
-<!-- End Banner -->
+<main id="main" class="wrap">
+<header class="page-head">
+    <p class="eyebrow">Category</p>
+    <h1>python</h1>
+<p class="page-sub">Page 2 of 2</p></header>
+<ol class="post-list">
+<li class="post">
+    <a class="post-title" href="../my-first-post.html">My first Post</a>
+<p class="post-summary">I generate this website using pelican and pelican-bootstrap3.</p>    <p class="post-meta"><time datetime="2014-04-13T19:20:00+02:00">Sun 13 April 2014</time> &middot; <a href="../category/python.html">python</a></p>
+</li>
 
-<!-- Content Container -->
-<div class="container">
-    <div class="row">
-        <div class="col-lg-12">
-            <article>
-                <h2><a href="../my-first-post.html">My first Post</a></h2>
-                <div class="summary"><p class="first last">I generate this website using pelican and pelican-bootstrap3.</p>
+</ol>
+<nav class="pagination" aria-label="Pages">
+    <ul>
+        <li class="prev"><a href="../category/python.html" aria-label="Previous page">&larr;</a></li>
+        <li><a href="../category/python.html">1</a></li>
+        <li class="active"><a href="../category/python2.html" aria-current="page">2</a></li>
+        <li class="next disabled"><span aria-hidden="true">&rarr;</span></li>
+    </ul>
+</nav>
+<p class="list-foot"><a href="../categories.html">All categories</a> &middot; <a href="../tags.html">All tags</a> &middot; <a href="../archives.html">Archives</a></p>
+</main>
 
-                    <a class="btn btn-default btn-xs" href="../my-first-post.html">more ...</a>
-                </div>
-            </article>
-            <hr/>
-
-        <ul class="pagination">
-                <li class="prev"><a href="../category/python.html">&laquo;</a>
-                </li>
-                    <li class=""><a
-                            href="../category/python.html">1</a></li>
-                    <li class="active"><a
-                            href="../category/python2.html">2</a></li>
-                <li class="next disabled"><a href="#">&raquo;</a></li>
-        </ul>
-        </div>
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <p>&copy; 2021 Yi Yao
+            &middot; Powered by <a href="http://docs.getpelican.com/">Pelican</a>
+            &middot; <a href="../archives.html">Archives</a>
+            &middot; <a href="../tags.html">Tags</a>
+            &middot; <a href="../feeds/yi-yao.atom.xml">Atom feed</a></p>
+        <p><a href="#">Back to top</a></p>
     </div>
-</div>
-<!-- End Content Container -->
-
-<footer>
-   <div class="container">
-      <hr>
-      <div class="row">
-         <div class="col-xs-10">&copy; 2017 Yi Yao
-            &middot; Powered by <a href="https://github.com/getpelican/pelican-themes/tree/master/pelican-bootstrap3" target="_blank">pelican-bootstrap3</a>,
-            <a href="http://docs.getpelican.com/" target="_blank">Pelican</a>,
-            <a href="http://getbootstrap.com" target="_blank">Bootstrap</a>         </div>
-         <div class="col-xs-2"><p class="pull-right"><i class="fa fa-arrow-up"></i> <a href="#">Back to top</a></p></div>
-      </div>
-   </div>
 </footer>
-<script src="../themestatic/js/jquery.min.js"></script>
-
-<!-- Include all compiled plugins (below), or include individual files as needed -->
-<script src="../themestatic/js/bootstrap.min.js"></script>
-
-<!-- Enable responsive features in IE8 with Respond.js (https://github.com/scottjehl/Respond) -->
-<script src="../themestatic/js/respond.min.js"></script>
-
-
-
-
+<script src="../themestatic/js/site.js" defer></script>
 </body>
 </html>

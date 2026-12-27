@@ -24,82 +24,46 @@
             <meta property="article:section" content="python" />
             <meta property="article:tag" content="python" />
             <meta property="article:author" content="Yi Yao" />
-
-
-
-    <!-- Bootstrap -->
-        <link rel="stylesheet" href="./themestatic/css/bootstrap.min.css" type="text/css"/>
-    <link href="./themestatic/css/font-awesome.min.css" rel="stylesheet">
-
-    <link href="./themestatic/css/pygments/native.css" rel="stylesheet">
-    <link rel="stylesheet" href="./themestatic/css/style.css" type="text/css"/>
-
-
-
+    <meta name="color-scheme" content="light dark">
+    <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
+    <link rel="stylesheet" href="./themestatic/css/site.css">
+    <link rel="alternate" type="application/atom+xml" title="Yi Yao's Homepage Atom feed" href="./feeds/yi-yao.atom.xml">
+    <link rel="alternate" type="application/rss+xml" title="Yi Yao's Homepage RSS feed" href="./feeds/yi-yao.rss.xml">
 </head>
-<body>
-
-<div class="navbar navbar-default navbar-fixed-top" role="navigation">
-    <div class="container">
-        <div class="navbar-header">
-            <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
-                <span class="sr-only">Toggle navigation</span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
-                <span class="icon-bar"></span>
+<body class="page-article">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="./index.html">
+            <span class="brand-tile" aria-hidden="true"><span class="brand-num">92</span><span class="brand-sym">Yy</span></span>
+            <span class="brand-name">Yi Yao's Homepage</span>
+        </a>
+        <nav class="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="./index.html">About Me</a></li>
+                <li><a href="./research.html">Research</a></li>
+                <li><a href="./categories.html" aria-current="page">Research Blogs</a></li>
+            </ul>
+            <button class="theme-toggle" type="button" aria-label="Switch between light and dark mode" title="Light / dark mode">
+                <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="currentColor"/></svg>
+                <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
             </button>
-            <a href="./" class="navbar-brand">
-Yi Yao's Homepage            </a>
-        </div>
-        <div class="collapse navbar-collapse navbar-ex1-collapse">
-            <ul class="nav navbar-nav">
-                    <li><a href="index.html">About Me</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="categories.html">Research Blogs</a></li>
-            </ul>
-            <ul class="nav navbar-nav navbar-right">
-            </ul>
-        </div>
-        <!-- /.navbar-collapse -->
+        </nav>
     </div>
-</div> <!-- /.navbar -->
+</header>
 
-<!-- Banner -->
-<!-- End Banner -->
-
-<!-- Content Container -->
-<div class="container">
-    <div class="row">
-        <div class="col-lg-12">
-    <section id="content">
-        <article>
-            <header class="page-header">
-                <h1>
-                    <a href="./horton.html"
-                       rel="bookmark"
-                       title="Permalink to horton">
-                        horton
-                    </a>
-                </h1>
-            </header>
-            <div class="entry-content">
-                <div class="panel">
-                    <div class="panel-body">
-<footer class="post-info">
-    <span class="label label-default">Date</span>
-    <span class="published">
-        <i class="fa fa-calendar"></i><time datetime="2014-12-09T00:09:00+01:00"> Tue 09 December 2014</time>
-    </span>
-
-
-
-
-
-<span class="label label-default">Tags</span>
-	<a href="./tag/python.html">python</a>
-    
-</footer><!-- /.post-info -->                    </div>
-                </div>
+<main id="main" class="wrap article-main">
+<article class="post-full">
+    <header class="post-head">
+<p class="eyebrow"><a href="./category/python.html">python</a></p>        <h1><a href="./horton.html" rel="bookmark" title="Permalink to horton">horton</a></h1>
+        <p class="post-meta">
+            <time datetime="2014-12-09T00:09:00+01:00">Tue 09 December 2014</time>
+            <span class="tag-row" aria-label="Tags">
+<a class="chip" href="./tag/python.html">python</a>
+            </span>
+        </p>
+    </header>
+    <div class="entry-content prose">
                 <p>horton is a development platform for electronic structure methods. It can do electronic density partition with different methods. I am trying to install it on killdevil, now.</p>
 <p>Here is how I use it on killdevil.</p>
 <div class="highlight"><pre><span></span><code><span class="n">module</span> <span class="nb">load</span> <span class="n">anaconda</span>
@@ -135,38 +99,24 @@ nosetests -v horton
 </code></pre></div>
 
 <p>This means I have succesfully install horton.</p>
-            </div>
-            <!-- /.entry-content -->
-        </article>
-    </section>
 
-        </div>
     </div>
-</div>
-<!-- End Content Container -->
+    <footer class="post-foot">
+        <a href="./categories.html">&larr; All posts</a>
+<a href="./category/python.html">More in python</a>    </footer>
+</article>
+</main>
 
-<footer>
-   <div class="container">
-      <hr>
-      <div class="row">
-         <div class="col-xs-10">&copy; 2021 Yi Yao
-            &middot; Powered by <a href="https://github.com/getpelican/pelican-themes/tree/master/pelican-bootstrap3" target="_blank">pelican-bootstrap3</a>,
-            <a href="http://docs.getpelican.com/" target="_blank">Pelican</a>,
-            <a href="http://getbootstrap.com" target="_blank">Bootstrap</a>         </div>
-         <div class="col-xs-2"><p class="pull-right"><i class="fa fa-arrow-up"></i> <a href="#">Back to top</a></p></div>
-      </div>
-   </div>
+<footer class="site-footer">
+    <div class="wrap footer-inner">
+        <p>&copy; 2021 Yi Yao
+            &middot; Powered by <a href="http://docs.getpelican.com/">Pelican</a>
+            &middot; <a href="./archives.html">Archives</a>
+            &middot; <a href="./tags.html">Tags</a>
+            &middot; <a href="./feeds/yi-yao.atom.xml">Atom feed</a></p>
+        <p><a href="#">Back to top</a></p>
+    </div>
 </footer>
-<script src="./themestatic/js/jquery.min.js"></script>
-
-<!-- Include all compiled plugins (below), or include individual files as needed -->
-<script src="./themestatic/js/bootstrap.min.js"></script>
-
-<!-- Enable responsive features in IE8 with Respond.js (https://github.com/scottjehl/Respond) -->
-<script src="./themestatic/js/respond.min.js"></script>
-
-
-
-
+<script src="./themestatic/js/site.js" defer></script>
 </body>
 </html>
