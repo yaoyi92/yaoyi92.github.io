@@ -17,6 +17,8 @@
     <meta name="color-scheme" content="light dark">
     <script>(function(){try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
     <link rel="stylesheet" href="./themestatic/css/site.css">
+    <link rel="stylesheet" href="./themestatic/css/ct-demo.css">
+    <script src="./themestatic/js/ct_backprojection.js" defer></script>
     <link rel="alternate" type="application/atom+xml" title="Yi Yao's Homepage Atom feed" href="./feeds/yi-yao.atom.xml">
     <link rel="alternate" type="application/rss+xml" title="Yi Yao's Homepage RSS feed" href="./feeds/yi-yao.rss.xml">
 </head>
@@ -49,6 +51,7 @@
 <div class="entry-content">
 <nav class="toc" aria-label="Project topics">
     <ul>
+        <li><a href="#ct-reconstruction">CT reconstruction</a></li>
         <li><a href="#artificial-intelligence-and-machine-learning">Artificial intelligence and machine learning</a></li>
         <li><a href="#high-performance-computing">High performance computing</a></li>
         <li><a href="#influence-of-charge-transfer-to-water-dynamics-in-solutions">Influence of charge transfer to water dynamics in solutions</a></li>
@@ -58,6 +61,22 @@
     </ul>
 </nav>
 
+<section class="topic" id="ct-reconstruction" aria-labelledby="ct-reconstruction-h">
+    <div class="topic-head">
+<img class="topic-icon" src="./images/research_ct.svg" alt="Sketch of a CT scan" loading="lazy">        <h2 id="ct-reconstruction-h">CT reconstruction</h2>
+    </div>
+    <div class="topic-seg">
+        <p class="finding">Computed tomography (CT) takes X-ray measurements from many angles around the body and computes a cross-sectional image from them. I work on CT reconstruction software, finding performance bottlenecks and optimizing the code across CPUs and GPUs.</p>
+        <figure class="ct-demo" data-ct-demo>
+            <div class="ct-panels">
+                <div class="ct-panel">X-ray scan<canvas data-ct-scan width="480" height="480" role="img" aria-label="An X-ray source circles a chest cross-section. A detector on the opposite side records a profile at every angle."></canvas><noscript><img src="./images/research_ct_scan.png" alt="An X-ray source above a chest cross-section, with the detector on the opposite side." width="480" height="480"></noscript></div>
+                <div class="ct-panel">Back projection<canvas data-ct-reco width="480" height="480" role="img" aria-label="Each filtered profile is spread back across the image. As the views add up, the chest cross-section appears."></canvas><noscript><img src="./images/research_ct_reconstruction.jpg" alt="The chest cross-section reconstructed from all 360 views." width="480" height="480"></noscript></div>
+            </div>
+            <div class="ct-bar" data-ct-bar hidden><button type="button" data-ct-toggle>Pause</button><span data-ct-count></span></div>
+            <figcaption>Filtered back projection: each X-ray profile is filtered, then spread back along the paths of its rays (orange). Adding up the views from a full turn reveals the cross-section. The chest slice is synthetic.</figcaption>
+        </figure>
+    </div>
+</section>
 <section class="topic" id="artificial-intelligence-and-machine-learning" aria-labelledby="artificial-intelligence-and-machine-learning-h">
     <div class="topic-head">
 <img class="topic-icon" src="./images/research_ai_ml.svg" alt="Neural network sketch" loading="lazy">        <h2 id="artificial-intelligence-and-machine-learning-h">Artificial intelligence and machine learning</h2>

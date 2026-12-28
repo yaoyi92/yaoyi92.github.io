@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120" width="160" height="120" role="img" aria-labelledby="t">
+  <title id="t">Sketch of a CT scan</title>
+  <rect width="160" height="120" fill="#ffffff"/>
+  <path d="M80 13 L36 98 A96 96 0 0 0 124 98 Z" fill="#f7dfd0"/>
+  <ellipse cx="80" cy="64" rx="33" ry="23" fill="#ffffff" stroke="#0a6a70" stroke-width="3"/>
+  <ellipse cx="66" cy="62" rx="9" ry="14" fill="#9fb7b8"/>
+  <ellipse cx="94" cy="62" rx="9" ry="14" fill="#9fb7b8"/>
+  <circle cx="80" cy="78" r="4" fill="#0a6a70"/>
+  <path d="M36 98 A96 96 0 0 0 124 98" fill="none" stroke="#0a6a70" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="80" cy="13" r="7" fill="#b5541c"/>
+</svg>
